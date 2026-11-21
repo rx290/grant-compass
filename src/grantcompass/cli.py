@@ -2,7 +2,7 @@ import argparse
 import sys
 
 from . import config as config_mod
-from . import professors, report, score
+from . import professors, professors_openalex, report, score
 
 
 def cmd_init(_args):
@@ -14,8 +14,11 @@ def cmd_init(_args):
 
 
 def cmd_professors(_args):
-    records = professors.run()
-    print(f"{len(records)} European PI records -> data/professors_raw.json")
+    """OpenAlex works search first (works for any country, no bot wall); OpenReview venue pass only as a fallback."""
+    records = professors_openalex.run()
+    if not records:
+        records = professors.run()
+    print(f"{len(records)} PI records -> data/professors_raw.json")
 
 
 def cmd_score(_args):
@@ -35,7 +38,7 @@ def main(argv=None):
     sub = parser.add_subparsers(dest="command", required=True)
 
     sub.add_parser("init", help="scaffold config.local.yaml").set_defaults(func=cmd_init)
-    sub.add_parser("professors", help="run OpenReview/OpenAlex PI discovery").set_defaults(func=cmd_professors)
+    sub.add_parser("professors", help="find PIs (OpenAlex works search, any country in config)").set_defaults(func=cmd_professors)
     sub.add_parser("score", help="score professors_raw.json + programs_raw.json").set_defaults(func=cmd_score)
 
     report_parser = sub.add_parser("report", help="render output/report.md + full_results.csv")
