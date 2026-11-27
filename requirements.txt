@@ -1,2 +1,3 @@
 requests>=2.31
 pyyaml>=6.0
+certifi>=2026.10.18  # via requests; older bundles trust emSign ECC Root CA - G3 (PYSEC-2026-4320)
