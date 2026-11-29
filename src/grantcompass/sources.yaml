@@ -142,6 +142,64 @@
     Filter to Europe + Funded. ToS discourages automated scraping — fetch
     individual result pages live via WebFetch on demand, don't bulk-crawl.
 
+- name: Jobbnorge (Norway)
+  url_template: "https://www.jobbnorge.no/en"
+  has_api: false
+  levels: [PhD]
+  region: Europe
+  notes: "Norwegian academic job board. PhD research fellows (stipendiat) are salaried staff. Search by keyword on the site; no stable query URL."
+
+- name: jobs.ac.uk PhDs (UK)
+  url_template: "https://www.jobs.ac.uk/search/?keywords={query}&jobTypeFacet%5B0%5D=phds"
+  has_api: false
+  levels: [PhD]
+  region: Europe
+  notes: "UK funded studentships. Check each listing says funding covers international (overseas) fees."
+
+- name: DAAD PhDGermany
+  url_template: "https://www.phdgermany.de/en/phd-offers?search={query}"
+  has_api: false
+  levels: [PhD]
+  region: Europe
+  notes: "Funded PhD offers from German universities and institutes, run by DAAD."
+
+# --- Outside Europe (region is not Europe; include only when the applicant names these countries) ---
+
+- name: KAUST graduate admissions (Saudi Arabia)
+  url_template: "https://www.kaust.edu.sa/en/study/admissions"
+  has_api: false
+  levels: [MS, PhD]
+  region: Middle East
+  notes: "Fully funded with stipend, housing and medical. Check the current fellowship terms on the page."
+
+- name: MBZUAI admissions (UAE)
+  url_template: "https://mbzuai.ac.ae/study/admission-process/"
+  has_api: false
+  levels: [MS, PhD]
+  region: Middle East
+  notes: "AI university, fully funded. Site blocks plain scripted fetches; open via WebFetch or browser."
+
+- name: FindAPhD (Australia)
+  url_template: "https://www.findaphd.com/phds/australia/?Keywords={query}"
+  has_api: false
+  levels: [PhD]
+  region: Oceania
+  notes: "Australian projects, many with RTP or university scholarships. Blocks scripted fetches; fetch individual pages on demand."
+
+- name: FindAPhD (USA)
+  url_template: "https://www.findaphd.com/phds/usa/?Keywords={query}"
+  has_api: false
+  levels: [PhD]
+  region: North America
+  notes: "US PhDs are usually funded by research or teaching assistantships; deadlines mostly December for the next autumn."
+
+- name: CAPES (Brazil)
+  url_template: "https://www.gov.br/capes/pt-br"
+  has_api: false
+  levels: [MS, PhD]
+  region: South America
+  notes: "Brazilian federal agency that funds doctoral stipends. Pages are in Portuguese."
+
 # --- Programmatic APIs (used by professors.py only) ---
 
 - name: OpenReview (conference papers -> PI discovery)
