@@ -3,7 +3,7 @@
 For each field keyword: recent works (from 2023) with an author at an institution in the target countries;
 the LAST author (usually the group leader / PI) is collected; authors are ranked by how many matching works
 they lead, then enriched with h-index and institution.
-Countries come from config applicant.countries (names or ISO-2 codes; "Europe" = all European codes).
+Countries come from config applicant.countries (regions, names or ISO-2 codes) minus applicant.exclude_countries.
 """
 import collections
 import json
@@ -13,30 +13,16 @@ from pathlib import Path
 import requests
 
 from .config import load_config
-from .professors import EUROPEAN_COUNTRY_CODES
+from .regions import codes_from_config, resolve_countries
 
 API = "https://api.openalex.org"
 DATA_DIR = Path(__file__).resolve().parents[2] / "data"
-NAME_TO_CODE = {
-    "sweden": "SE", "belgium": "BE", "netherlands": "NL", "germany": "DE", "australia": "AU", "canada": "CA",
-    "norway": "NO", "finland": "FI", "denmark": "DK", "france": "FR", "switzerland": "CH", "austria": "AT",
-    "ireland": "IE", "italy": "IT", "spain": "ES", "portugal": "PT", "united kingdom": "GB", "uk": "GB",
-    "united states": "US", "usa": "US", "new zealand": "NZ", "japan": "JP", "south korea": "KR", "singapore": "SG",
-}
 MAILTO = "grantcompass@example.org"   # OpenAlex polite pool; generic, no personal data
 
 
-def country_codes(names):
-    codes = set()
-    for n in names or ["Europe"]:
-        key = str(n).strip().lower()
-        if key == "europe":
-            codes |= EUROPEAN_COUNTRY_CODES
-        elif len(key) == 2:
-            codes.add(key.upper())
-        elif key in NAME_TO_CODE:
-            codes.add(NAME_TO_CODE[key])
-    return codes
+def country_codes(names, exclude=None):
+    """Kept for callers of the old name; see regions.resolve_countries."""
+    return resolve_countries(names, exclude)
 
 
 def _get(path, params):
@@ -53,7 +39,9 @@ def _get(path, params):
 
 def run(per_keyword=100, top=60):
     cfg = load_config()
-    codes = country_codes(cfg.get("applicant", {}).get("countries"))
+    codes = codes_from_config(cfg)
+    if not codes:
+        return []  # nothing left after exclusions or only unknown names; the CLI warns about those
     keywords = cfg.get("applicant", {}).get("field_keywords", [])
     years = cfg.get("search", {}).get("years", [2025, 2026])
     since = f"{min(min(years), 2023)}-01-01"

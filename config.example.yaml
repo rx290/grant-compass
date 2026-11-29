@@ -15,7 +15,10 @@ applicant:
     - machine learning
   gpa: 3.5                          # your grade on whatever scale you use (GPA, CGPA, percentage, etc.)
   gpa_scale: 4.0                    # e.g. 4.0, 5.0, or 100 for a percentage
-  countries: [Europe]               # default: all of Europe. Narrow it if you want, e.g. [Germany, Netherlands]
+  countries: [Europe]               # default: all of Europe. Regions: Europe, Middle East, Asia, Oceania,
+                                    # North America, South America, Africa. Or countries/ISO-2 codes,
+                                    # e.g. [Germany, Netherlands] or [Europe, Middle East, Australia]
+  exclude_countries: []             # subtracted afterwards: countries [Asia] + exclude_countries [China] = Asia without China
 
 search:
   venues:                           # conference venues professors.py queries via OpenReview (PhD/MS only)

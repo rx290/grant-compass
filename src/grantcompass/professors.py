@@ -1,7 +1,7 @@
 """
 Deterministic PI-discovery pipeline: OpenReview accepted papers -> last author
 (flagged as likely PI) -> OpenAlex enrichment (institution, country, h-index) ->
-filtered to Europe -> data/professors_raw.json.
+filtered to the configured countries -> data/professors_raw.json.
 
 Clean-room design note: this reimplements the *concept* of arjunk00/phd-finder
 (OpenReview -> last-author -> citation-metrics) using only OpenReview's and
@@ -16,14 +16,11 @@ from pathlib import Path
 import requests
 
 from .config import load_config
+from .regions import REGION_CODES, codes_from_config
 
 OPENREVIEW_API = "https://api2.openreview.net/notes"
 OPENALEX_API = "https://api.openalex.org/authors"
-EUROPEAN_COUNTRY_CODES = {
-    "DE", "FR", "NL", "CH", "SE", "NO", "FI", "DK", "IT", "ES", "PT", "AT",
-    "BE", "IE", "PL", "GB", "UK", "CZ", "HU", "GR", "RO", "BG", "HR", "SI",
-    "SK", "EE", "LV", "LT", "LU", "IS", "CY", "MT",
-}
+EUROPEAN_COUNTRY_CODES = REGION_CODES["Europe"] | {"UK"}  # old name, kept for importers
 DATA_DIR = Path(__file__).resolve().parents[2] / "data"
 
 
@@ -78,6 +75,7 @@ def run() -> list[dict]:
     venues = search_cfg.get("venues", [])
     max_papers = search_cfg.get("max_papers_per_venue", 50)
     keywords = cfg.get("applicant", {}).get("field_keywords", [])
+    codes = codes_from_config(cfg)
 
     records = []
     seen_authors = set()
@@ -92,7 +90,7 @@ def run() -> list[dict]:
                 enriched = enrich_author(author)
                 if not enriched:
                     continue
-                if enriched.get("country_code") not in EUROPEAN_COUNTRY_CODES:
+                if enriched.get("country_code") not in codes:
                     continue
                 enriched["source_venue"] = venue
                 enriched["source_paper_title"] = (paper.get("content", {}) or {}).get("title", {}).get("value")
