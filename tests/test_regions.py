@@ -27,6 +27,11 @@ class TestResolveCountries(unittest.TestCase):
     def test_names_codes_and_aliases_mix(self):
         self.assertEqual(resolve_countries(["Saudi Arabia", "ae", "UK", "Qatar"]), {"SA", "AE", "GB", "QA"})
 
+    def test_asia_and_africa_country_names(self):
+        self.assertEqual(resolve_countries(["Brunei", "Republic of Korea", "South Africa", "Egypt"]),
+                         {"BN", "KR", "ZA", "EG"})
+        self.assertIn("ZA", resolve_countries(["Africa"]))
+
     def test_asia_keeps_china_unless_excluded(self):
         self.assertIn("CN", resolve_countries(["Asia"]))
         codes = resolve_countries(["Asia"], exclude=["China"])

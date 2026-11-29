@@ -74,6 +74,12 @@ class TestRegistry(unittest.TestCase):
                 with self.subTest(source=s["name"], code=code):
                     self.assertIn(code, REGION_CODES[s["region"]])
 
+    def test_asia_without_china_on_the_real_registry(self):
+        cfg = {"applicant": {"countries": ["Asia"], "exclude_countries": ["China"], "degree_target": ["PhD"]}}
+        picked = {s.get("countries", [None])[0] for s in select(cfg, self.sources)}
+        self.assertNotIn("CN", picked)
+        self.assertTrue({"JP", "KR", "SG", "HK"} <= picked)
+
     def test_money_fields_carry_a_source(self):
         for s in self.sources:
             if any(k in s for k in ("stipend_info", "housing", "english_test", "residency_path")):
@@ -82,7 +88,7 @@ class TestRegistry(unittest.TestCase):
 
     def test_every_region_the_readme_promises_has_sources(self):
         regions = {s["region"] for s in self.sources}
-        for region in ("Europe", "Middle East", "Oceania", "North America", "South America"):
+        for region in ("Europe", "Middle East", "Asia", "Oceania", "North America", "South America", "Africa"):
             self.assertIn(region, regions)
 
 

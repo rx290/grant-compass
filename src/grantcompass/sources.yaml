@@ -1,12 +1,12 @@
 # Curated registry of official/aggregator scholarship & program sources, Europe first.
 # `has_api: true` sources are fetched programmatically (see professors.py for the
 # only networked script in this repo). `has_api: false` sources have no stable
-# public API/RSS — the grant-compass skill instructs Claude to hit these
+# public API/RSS; the grant-compass skill instructs Claude to hit these
 # live via WebSearch/WebFetch at run time, using {query} built from the
 # applicant's field_keywords + degree_target, and to write compact structured
 # JSON (not raw page text) to data/programs_raw.json.
 #
-# `levels`: which degree levels an entry is relevant for — any of
+# `levels`: which degree levels an entry is relevant for: any of
 #   Bachelors, MS, PhD
 # `region`: Europe, Middle East, Asia, Oceania, North America, South America,
 #   Africa or Global. Region names match src/grantcompass/regions.py.
@@ -18,7 +18,7 @@
 # `grantcompass sources` prints the entries that fit the current config.
 
 # --- Aggregator platforms: cover ALL degree levels, one query surfaces many
-# --- individual scholarships. Check these first — cheapest way to get broad
+# --- individual scholarships. Check these first: cheapest way to get broad
 # --- coverage before querying single-scheme sites one at a time.
 
 - name: Scholarshipportal.com
@@ -68,7 +68,7 @@
   notes: >
     Covers both short-term funded mobility for bachelor's students and
     Erasmus Mundus Joint Masters (fully funded, tuition + stipend). Filter by
-    level on the portal — bachelor's mobility is typically partial funding
+    level on the portal: bachelor's mobility is typically partial funding
     (grant top-up), Erasmus Mundus Masters is fully funded.
 
 - name: Erasmus Mundus Joint Masters Catalogue
@@ -88,7 +88,7 @@
   notes: >
     EU-funded PhD networks. Open calls and funded-project lists are published
     on this portal and on the EU Funding & Tenders portal (ec.europa.eu/info/funding-tenders).
-    No stable public API — check live.
+    No stable public API, check live.
 
 - name: EURAXESS Jobs
   url_template: "https://euraxess.ec.europa.eu/jobs/search?f%5B0%5D=job_field%3A{query}&f%5B1%5D=country%3AEurope"
@@ -97,7 +97,7 @@
   region: Europe
   notes: >
     Pan-European researcher job board, includes funded PhD positions. Has an
-    RSS feed per saved search (append &format=rss to a search URL) — prefer
+    RSS feed per saved search (append &format=rss to a search URL); prefer
     that over scraping the HTML when possible.
 
 # --- National / country-specific schemes (open to international students) ---
@@ -110,7 +110,7 @@
   countries: ["DE"]
   notes: >
     Germany-wide scholarship search covering all degree levels. Filter by
-    subject group and degree. No stable public API — search live via WebFetch.
+    subject group and degree. No stable public API, search live via WebFetch.
 
 - name: Stipendium Hungaricum (Hungary)
   url_template: "https://stipendiumhungaricum.hu/apply/study-programmes-2/?search={query}"
@@ -127,6 +127,14 @@
   region: Europe
   countries: ["TR"]
   notes: "Turkish government scholarship, fully funded, all degree levels. Treated here as part of the wider Europe/Eurasia study region."
+
+- name: TUBITAK 2215 graduate scholarship (Türkiye)
+  url_template: "https://tubitak.gov.tr/en/scholarships/postgraduate/international-scholarships"
+  has_api: false
+  levels: [MS, PhD]
+  region: Europe
+  countries: ["TR"]
+  notes: "TÜBİTAK's international scholarship list, including 2215 for international MS and PhD students at Turkish universities (up to 2 years MS, 4 years PhD). The dedicated 2215 page URL returned 404 on 2026-11-29; open it from this list."
 
 - name: AcademicTransfer (Netherlands)
   url_template: "https://www.academictransfer.com/en/jobs/?discipline={query}&position=phd"
@@ -149,7 +157,7 @@
   levels: [PhD]
   region: Europe
   notes: >
-    Filter to Europe + Funded. ToS discourages automated scraping — fetch
+    Filter to Europe + Funded. ToS discourages automated scraping, so fetch
     individual result pages live via WebFetch on demand, don't bulk-crawl.
 
 - name: Jobbnorge (Norway)
@@ -409,6 +417,204 @@
   countries: ["MX"]
   notes: "Federal science agency (renamed from CONAHCYT; conahcyt.mx still loads). Funds stipends for students in its accredited graduate programs. Pages are in Spanish."
 
+# --- Asia. Turkey (TUBITAK) sits in the Europe block above with the other Turkish entry.
+
+- name: MEXT Scholarship (Japan)
+  url_template: "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/"
+  has_api: false
+  levels: [Bachelors, MS, PhD]
+  region: Asia
+  countries: ["JP"]
+  stipend_info: "Research students (master's or doctoral level): JPY 143,000-145,000 a month, tuition exempted, round-trip airfare"
+  source: "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/ (checked 2026-11-29)"
+  notes: "Apply through a Japanese embassy (usually April-May) or through university recommendation. MEXT's own English page: mext.go.jp/en/policy/education/highered/title02/detail02/sdetail02/1373897.htm"
+
+- name: Study in Japan / JASSO scholarship list (Japan)
+  url_template: "https://www.studyinjapan.go.jp/en/planning/scholarships/"
+  has_api: false
+  levels: [Bachelors, MS, PhD]
+  region: Asia
+  countries: ["JP"]
+  notes: "JASSO's official list of government, university and private scholarships for international students, including the JASSO Honors Scholarship."
+
+- name: JSPS fellowships (Japan, postdoctoral)
+  url_template: "https://www.jsps.go.jp/english/e-fellow/"
+  has_api: false
+  levels: [PhD]
+  region: Asia
+  countries: ["JP"]
+  notes: "Postdoctoral and short-term research fellowships with a Japanese host. Not a PhD studentship; listed for applicants finishing a PhD."
+
+- name: OIST PhD program (Japan)
+  url_template: "https://www.oist.jp/admissions"
+  has_api: false
+  levels: [PhD]
+  region: Asia
+  countries: ["JP"]
+  stipend_info: "About JPY 2.6 million a year (taxable) in year one, rising to about JPY 3.6 million; tuition covered"
+  housing: "Subsidised on-campus housing: JPY 21,600 a month for a furnished single apartment, JPY 18,000 per person in a shared two-room apartment"
+  source: "https://www.oist.jp/education/student-support (checked 2026-11-29)"
+  notes: "English-language 5-year PhD in Okinawa. Students live on campus for at least the first year."
+
+- name: Global Korea Scholarship, GKS (South Korea)
+  url_template: "https://www.studyinkorea.go.kr/"
+  has_api: false
+  levels: [Bachelors, MS, PhD]
+  region: Asia
+  countries: ["KR"]
+  notes: "NIIED runs it. Guidelines sit under Scholarship > GKS Notice. Apply through an embassy or a designated university, not both. The old English GKS URL returns 404 and the site opens in Korean (2026-11-29)."
+
+- name: KAIST international graduate admission (South Korea)
+  url_template: "https://admission.kaist.ac.kr/intl-graduate/"
+  has_api: false
+  levels: [MS, PhD]
+  region: Asia
+  countries: ["KR"]
+  notes: "Lists KAIST Scholarship, KAIST Collaborative and GKS tracks. Amounts are on the linked scholarship and cost-of-study pages."
+
+- name: POSTECH scholarships (South Korea)
+  url_template: "https://postech.ac.kr/eng/admission-aid/scholarship_information.do"
+  has_api: false
+  levels: [MS, PhD]
+  region: Asia
+  countries: ["KR"]
+  notes: "Scholarship information plus scholarship_types.do on the same site. The graduate admissions site adm-g.postech.ac.kr currently shows domestic notices only (2026-11-29)."
+
+- name: UNIST international graduate admission (South Korea)
+  url_template: "https://admg-intl.unist.ac.kr/"
+  has_api: false
+  levels: [MS, PhD]
+  region: Asia
+  countries: ["KR"]
+  notes: "Graduate students are admitted as government or UNIST scholarship students. Amounts are on unist.ac.kr/unist/admissions/scholarship-info-grad.do (script-rendered, read it in a browser)."
+
+- name: BK21 FOUR (South Korea)
+  url_template: "https://bk21four.nrf.re.kr/"
+  has_api: false
+  levels: [MS, PhD]
+  region: Asia
+  countries: ["KR"]
+  notes: "Government fund that pays stipends to graduate students inside BK21 research groups. No direct application: ask a prospective supervisor whether their lab is in BK21. Site is in Korean."
+
+- name: Malaysia International Scholarship (Malaysia)
+  url_template: "https://biasiswa.mohe.gov.my/INTER/"
+  has_api: false
+  levels: [MS, PhD]
+  region: Asia
+  countries: ["MY"]
+  notes: "Ministry of Higher Education scholarship for international postgraduate students at Malaysian universities."
+
+- name: Universiti Teknologi PETRONAS postgraduate (Malaysia)
+  url_template: "https://www.utp.edu.my/"
+  has_api: false
+  levels: [MS, PhD]
+  region: Asia
+  countries: ["MY"]
+  notes: "Graduate Assistant (GA) and Graduate Research Assistant (GRA) schemes cover tuition and pay a monthly allowance, per UTP's postgraduate handbook. Amounts vary by scheme and project; confirm with the Centre for Graduate Studies."
+
+- name: UTM School of Graduate Studies (Malaysia)
+  url_template: "https://sps.utm.my/"
+  has_api: false
+  levels: [MS, PhD]
+  region: Asia
+  countries: ["MY"]
+  notes: "Lists UTM and external scholarships for international postgraduates. UTM's own international PhD award is a partial tuition waiver, so look for supervisor-funded GRA posts for full funding."
+
+- name: SINGA, A*STAR (Singapore)
+  url_template: "https://www.a-star.edu.sg/Scholarships"
+  has_api: false
+  levels: [PhD]
+  region: Asia
+  countries: ["SG"]
+  fetch: "SINGA page 404 to scripts and WebFetch (2026-11-29); open from the A*STAR scholarships page in a browser"
+  notes: "Bond-free 4-year PhD award at NUS, NTU, SUTD or SIT with A*STAR. Two intakes a year; deadlines have been 1 June and 1 December."
+
+- name: NUS Graduate School scholarships (Singapore)
+  url_template: "https://nusgs.nus.edu.sg/scholarships/"
+  has_api: false
+  levels: [MS, PhD]
+  region: Asia
+  countries: ["SG"]
+  notes: "Research Scholarship and other NUS awards. Page content is script-rendered; read amounts in a browser."
+
+- name: NTU graduate scholarships (Singapore)
+  url_template: "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships"
+  has_api: false
+  levels: [MS, PhD]
+  region: Asia
+  countries: ["SG"]
+  notes: "Research Scholarship and SINGA for NTU research programmes. Page content is script-rendered."
+
+- name: Taiwan International Graduate Program, TIGP (Taiwan)
+  url_template: "https://tigp.sinica.edu.tw/"
+  has_api: false
+  levels: [PhD]
+  region: Asia
+  countries: ["TW"]
+  notes: "English-taught PhD programs run by Academia Sinica with partner universities. Fellowship amounts are on the Fellowships & Grants page (/pages/3511 links to them)."
+
+- name: Taiwan Scholarship, MOE (Taiwan)
+  url_template: "https://taiwanscholarship.moe.gov.tw/"
+  has_api: false
+  levels: [Bachelors, MS, PhD]
+  region: Asia
+  countries: ["TW"]
+  fetch: "loads for curl but WebFetch refuses the domain (2026-11-29)"
+  notes: "Ministry of Education scholarship for international degree students; apply through the Taiwan office in your country."
+
+- name: Hong Kong PhD Fellowship Scheme (Hong Kong)
+  url_template: "https://cerg1.ugc.edu.hk/hkpfs/index.html"
+  has_api: false
+  levels: [PhD]
+  region: Asia
+  countries: ["HK"]
+  stipend_info: "HK$344,400 a year (2026/27) plus HK$14,400 a year for conference and research travel"
+  source: "https://cerg1.ugc.edu.hk/hkpfs/index.html (checked 2026-11-29)"
+  notes: "Run by the Research Grants Council. Apply through the RGC portal and to a Hong Kong university; how-to on /hkpfs/apply.html."
+
+- name: KNB Scholarship (Indonesia)
+  url_template: "https://knb.kemdiktisaintek.go.id/"
+  has_api: false
+  levels: [Bachelors, MS, PhD]
+  region: Asia
+  countries: ["ID"]
+  notes: "Indonesian government scholarship for students from developing countries. Needs a recommendation from the Indonesian embassy. The older knb.kemdikbud.go.id host timed out (2026-11-29)."
+
+- name: Brunei Darussalam Government Scholarship (Brunei)
+  url_template: "https://www.mfa.gov.bn/Pages/online-bdgs.aspx"
+  has_api: false
+  levels: [Bachelors, MS]
+  region: Asia
+  countries: ["BN"]
+  notes: "Ministry of Foreign Affairs online application. Covers diploma, bachelor's and master's study at Brunei universities; deadline has been mid-February."
+
+- name: Chinese Government Scholarship, CSC (China)
+  url_template: "https://www.campuschina.org/"
+  has_api: false
+  levels: [Bachelors, MS, PhD]
+  region: Asia
+  countries: ["CN"]
+  fetch: "blocked (HTTP 412 to scripts, 2026-11-29)"
+  notes: "China Scholarship Council portal. Leave China out with exclude_countries if you don't want it."
+
+# --- Africa
+
+- name: National Research Foundation funding (South Africa)
+  url_template: "https://www.nrf.ac.za/funding/"
+  has_api: false
+  levels: [MS, PhD]
+  region: Africa
+  countries: ["ZA"]
+  notes: "Postgraduate bursaries and grant-linked studentships. Most NRF calls are for South African citizens and permanent residents; check each call before applying."
+
+- name: Study in Egypt scholarships (Egypt)
+  url_template: "https://admission.study-in-egypt.gov.eg/"
+  has_api: false
+  levels: [MS, PhD]
+  region: Africa
+  countries: ["EG"]
+  notes: "Government admission portal for international students, including the EGYAID scholarship. University and embassy notices describe EGYAID as a partial tuition discount, not full funding; confirm the current terms on the portal."
+
 # --- Programmatic APIs (used by professors.py only) ---
 
 - name: OpenReview (conference papers -> PI discovery)
@@ -418,7 +624,7 @@
   region: Global
   notes: >
     Used by professors.py only. Public read API, no key required, no ToS
-    concerns — this is the one component in this repo that makes its own
+    concerns; this is the one component in this repo that makes its own
     HTTP calls.
 
 - name: OpenAlex (author/institution enrichment)

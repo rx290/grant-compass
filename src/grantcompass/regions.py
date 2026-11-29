@@ -46,8 +46,10 @@ NAME_TO_CODE = {
     "brazil": "BR", "chile": "CL", "argentina": "AR", "colombia": "CO", "peru": "PE",
     "china": "CN", "japan": "JP", "south korea": "KR", "korea": "KR", "singapore": "SG",
     "hong kong": "HK", "taiwan": "TW", "malaysia": "MY", "india": "IN", "pakistan": "PK",
-    "thailand": "TH", "indonesia": "ID", "vietnam": "VN",
-    "south africa": "ZA", "rwanda": "RW", "kenya": "KE", "morocco": "MA",
+    "thailand": "TH", "indonesia": "ID", "vietnam": "VN", "brunei": "BN", "republic of korea": "KR",
+    "philippines": "PH", "bangladesh": "BD", "sri lanka": "LK", "nepal": "NP",
+    "south africa": "ZA", "rwanda": "RW", "kenya": "KE", "morocco": "MA", "ghana": "GH",
+    "nigeria": "NG", "ethiopia": "ET", "tunisia": "TN",
 }
 DEFAULT_REGIONS = ["Europe"]
 
