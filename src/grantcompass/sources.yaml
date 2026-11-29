@@ -8,8 +8,8 @@
 #
 # `levels`: which degree levels an entry is relevant for — any of
 #   Bachelors, MS, PhD
-# `region`: currently always "Europe" — kept as a field (not hardcoded) so a
-# future non-EU registry can be added alongside this one without a rewrite.
+# `region`: Europe for most entries; a few non-Europe sources (Middle East,
+# Oceania, North America, South America) sit in their own block below.
 
 # --- Aggregator platforms: cover ALL degree levels, one query surfaces many
 # --- individual scholarships. Check these first — cheapest way to get broad
