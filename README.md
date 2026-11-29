@@ -11,7 +11,7 @@
   <img alt="Python 3.10+" src="https://img.shields.io/badge/python-3.10%2B-blue">
   <img alt="Built for Claude Code" src="https://img.shields.io/badge/built%20for-Claude%20Code-5A67D8">
   <img alt="PRs Welcome" src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg">
-  <img alt="Tests" src="https://img.shields.io/badge/tests-38%2F38%20passing-success">
+  <img alt="Tests" src="https://img.shields.io/badge/tests-40%2F40%20passing-success">
 </p>
 
 <p align="center">
@@ -38,7 +38,7 @@
 
 I went looking for something that could find fully-funded study options matched to my grades and field, and came up mostly empty. There are a handful of "PhD finder" repos on GitHub, but they all had a problem for me: one only covers professors in the US, UK, Canada and Australia, one needs its own paid LLM key plus a Feishu account just to rank a list, and none of them know what a funding scheme is or care what level you're applying at. Bachelor's students especially seem to get ignored by every one of these tools, even though there's just as much scholarship money out there for undergrad as there is for a PhD.
 
-So I read through all three, kept the parts worth keeping, threw out the two repos' code entirely since neither one has a license (more on that below), and built this instead. It's not tied to any one degree level or, really, any one continent. Europe is just the default because that's what I needed first, and it's where the source list is deepest. Since then I've added the Gulf (Saudi Arabia, UAE, Qatar), Australia and New Zealand, the US and Canada, and Brazil, Chile and Mexico, because I kept getting asked about them.
+So I read through all three, kept the parts worth keeping, threw out the two repos' code entirely since neither one has a license (more on that below), and built this instead. It's not tied to any one degree level or, really, any one continent. Europe is just the default because that's what I needed first, and it's where the source list is deepest. Since then I've added the Gulf (Saudi Arabia, UAE, Qatar), East and Southeast Asia, Australia and New Zealand, the US and Canada, Brazil, Chile and Mexico, and a first bit of Africa, because I kept getting asked about them.
 
 ## What it actually does
 
@@ -48,7 +48,7 @@ The scoring part matters more than it sounds like it should. Most of these lists
 
 It checks the big aggregator sites first (Scholarshipportal, Bachelorsportal, Mastersportal, PhDportal, European Funding Guide) since each of those already lists thousands of individual scholarships in one place, then works through the named schemes (DAAD, Erasmus and Erasmus Mundus, MSCA, EURAXESS, Stipendium Hungaricum, Türkiye Bursları) and a few national job boards to fill in anything the aggregators missed.
 
-Outside Europe I went with official pages over aggregators: KAUST, KFUPM, King Saud and King Abdulaziz in Saudi Arabia, MBZUAI, Khalifa and UAEU in the UAE, HBKU and Qatar University, Study Australia and the RTP, the NZ government scholarships, EducationUSA, EduCanada, CAPES, CNPq, ANID and SECIHTI. I checked every one of those URLs on 29 Nov 2026. A few of them (MBZUAI, FindAPhD, EducationUSA, Qatar University, the Australian government pages) refuse or time out on scripted requests, so those entries carry a `fetch` note saying so. Where a page actually states the stipend or housing, I copied that into the entry along with the page it came from, and nowhere else.
+Outside Europe I went with official pages over aggregators: KAUST, KFUPM, King Saud and King Abdulaziz in Saudi Arabia, MBZUAI, Khalifa and UAEU in the UAE, HBKU and Qatar University, Study Australia and the RTP, the NZ government scholarships, EducationUSA, EduCanada, CAPES, CNPq, ANID and SECIHTI. In Asia it's MEXT, OIST, GKS, KAIST, POSTECH, UNIST, SINGA, NUS, NTU, HKPFS, TIGP, the Taiwan Scholarship, MIS, KNB, Brunei's government scholarship and CSC, plus TÜBİTAK 2215 for Turkey and NRF and Study in Egypt for Africa. OIST is the standout on pay, around JPY 2.6 to 3.6 million a year with cheap campus housing. I checked every one of those URLs on 29 Nov 2026. A few of them (MBZUAI, FindAPhD, EducationUSA, Qatar University, CSC, the Australian government pages) refuse or time out on scripted requests, so those entries carry a `fetch` note saying so. Where a page actually states the stipend or housing, I copied that into the entry along with the page it came from, and nowhere else.
 
 ### Picking countries
 
@@ -151,7 +151,8 @@ tests/                                  # scoring, region filtering, source sele
 - [ ] Per-region sub-registries (Nordic, DACH, Benelux) as the source list grows past what one file can hold cleanly
 - [ ] A `grantcompass export --ics` command to drop deadlines straight into a calendar
 - [x] Region and country filtering past Europe, with exclusions (Middle East, Oceania, the Americas so far)
-- [ ] More non-Europe sources: Fulbright, Chevening, Commonwealth, Gates Cambridge, MEXT, and anything in Asia and Africa, which have no entries yet
+- [x] Asia and Africa: Japan, Korea, Singapore, Hong Kong, Taiwan, Malaysia, Indonesia, Brunei, China, South Africa, Egypt
+- [ ] More sources: Fulbright, Chevening, Commonwealth, Gates Cambridge, and more of Africa
 - [ ] Community-contributed `sources.yaml` entries for fields outside CS/engineering
 - [ ] Basic CI once there's more than one contributor to it
 
