@@ -1,4 +1,4 @@
-# Curated registry of official/aggregator European scholarship & program sources.
+# Curated registry of official/aggregator scholarship & program sources, Europe first.
 # `has_api: true` sources are fetched programmatically (see professors.py for the
 # only networked script in this repo). `has_api: false` sources have no stable
 # public API/RSS — the grant-compass skill instructs Claude to hit these
@@ -8,8 +8,14 @@
 #
 # `levels`: which degree levels an entry is relevant for — any of
 #   Bachelors, MS, PhD
-# `region`: Europe for most entries; a few non-Europe sources (Middle East,
-# Oceania, North America, South America) sit in their own block below.
+# `region`: Europe, Middle East, Asia, Oceania, North America, South America,
+#   Africa or Global. Region names match src/grantcompass/regions.py.
+# `countries` (optional): ISO-2 codes for a single-country source. When set,
+#   the entry only matches applicants targeting those countries.
+# Optional, only when the source page says so: `stipend_info`, `housing`,
+#   `english_test`, `residency_path`, plus `source` naming the page and date.
+# `fetch`: what a scripted check saw, when the page blocks bots or rate-limits.
+# `grantcompass sources` prints the entries that fit the current config.
 
 # --- Aggregator platforms: cover ALL degree levels, one query surfaces many
 # --- individual scholarships. Check these first — cheapest way to get broad
@@ -101,6 +107,7 @@
   has_api: false
   levels: [Bachelors, MS, PhD]
   region: Europe
+  countries: ["DE"]
   notes: >
     Germany-wide scholarship search covering all degree levels. Filter by
     subject group and degree. No stable public API — search live via WebFetch.
@@ -110,6 +117,7 @@
   has_api: false
   levels: [Bachelors, MS, PhD]
   region: Europe
+  countries: ["HU"]
   notes: "Hungarian government scholarship, fully funded, all degree levels, open to international applicants."
 
 - name: Türkiye Scholarships (Türkiye Bursları)
@@ -117,6 +125,7 @@
   has_api: false
   levels: [Bachelors, MS, PhD]
   region: Europe
+  countries: ["TR"]
   notes: "Turkish government scholarship, fully funded, all degree levels. Treated here as part of the wider Europe/Eurasia study region."
 
 - name: AcademicTransfer (Netherlands)
@@ -124,6 +133,7 @@
   has_api: false
   levels: [PhD]
   region: Europe
+  countries: ["NL"]
   notes: "Dutch university PhD/postdoc job board; Dutch PhDs are salaried positions (funded by default)."
 
 - name: AcademicPositions.com
@@ -147,58 +157,257 @@
   has_api: false
   levels: [PhD]
   region: Europe
+  countries: ["NO"]
   notes: "Norwegian academic job board. PhD research fellows (stipendiat) are salaried staff. Search by keyword on the site; no stable query URL."
 
 - name: jobs.ac.uk PhDs (UK)
-  url_template: "https://www.jobs.ac.uk/search/?keywords={query}&jobTypeFacet%5B0%5D=phds"
+  url_template: "https://www.jobs.ac.uk/search/?keywords={query}&jobTypeFacet=phds"
   has_api: false
   levels: [PhD]
   region: Europe
+  countries: ["GB"]
   notes: "UK funded studentships. Check each listing says funding covers international (overseas) fees."
 
 - name: DAAD PhDGermany
-  url_template: "https://www.phdgermany.de/en/phd-offers?search={query}"
+  url_template: "https://www.daad.de/en/studying-in-germany/phd-studies-research/phd-germany/"
   has_api: false
   levels: [PhD]
   region: Europe
-  notes: "Funded PhD offers from German universities and institutes, run by DAAD."
+  countries: ["DE"]
+  notes: "Funded PhD offers from German universities and institutes, run by DAAD. phdgermany.de now redirects to this page; search from there."
 
-# --- Outside Europe (region is not Europe; include only when the applicant names these countries) ---
+- name: Jobindex (Denmark)
+  url_template: "https://www.jobindex.dk/jobsoegning?q=ph.d.+{query}"
+  has_api: false
+  levels: [PhD]
+  region: Europe
+  countries: ["DK"]
+  notes: "Danish job board that carries university PhD calls (Danish PhDs are mostly salaried). academicjobs.dk did not resolve on 2026-11-29, so it is not listed."
 
-- name: KAUST graduate admissions (Saudi Arabia)
-  url_template: "https://www.kaust.edu.sa/en/study/admissions"
+- name: Varbi (Sweden, per-university boards)
+  url_template: "https://uu.varbi.com/en/"
+  has_api: false
+  levels: [PhD]
+  region: Europe
+  countries: ["SE"]
+  notes: >
+    Swedish universities post doctoral student jobs (salaried) on their own Varbi
+    subdomain: uu.varbi.com (Uppsala), lu.varbi.com (Lund), kth.varbi.com (KTH) all
+    loaded on 2026-11-29. The bare varbi.com host serves a broken TLS certificate.
+
+# --- Outside Europe. Each entry has `countries` (ISO-2), so it only shows up when the
+# --- applicant targets that country or its region. `fetch` records what a scripted
+# --- check saw on the date given; "blocked" pages still open in a normal browser.
+# --- Money and housing fields quote the page named in `source` and drift every cycle.
+
+- name: KAUST Fellowship (Saudi Arabia)
+  url_template: "https://admissions.kaust.edu.sa/fees-funding"
   has_api: false
   levels: [MS, PhD]
   region: Middle East
-  notes: "Fully funded with stipend, housing and medical. Check the current fellowship terms on the page."
+  countries: ["SA"]
+  stipend_info: "PhD USD 25,000-30,000 a year, MS about USD 20,000 a year"
+  housing: "Base accommodation included: shared for single students, two-bedroom unit for married students"
+  source: "https://admissions.kaust.edu.sa/fees-funding (checked 2026-11-29)"
+  notes: "Admitted students are considered for the fellowship automatically. Includes health insurance. Old /en/study/admissions URL now 404s."
+
+- name: KFUPM graduate scholarships (Saudi Arabia)
+  url_template: "https://kfupm.edu.sa/study/international-students/fees-and-scholarships"
+  has_api: false
+  levels: [MS, PhD]
+  region: Middle East
+  countries: ["SA"]
+  notes: "Full scholarships for strong international MS/PhD applicants, run by the Deanship of Graduate Studies. Check the current GPA and English test minimums on the page."
+
+- name: King Saud University Initiative (Saudi Arabia, PhD)
+  url_template: "https://dgsinitiative.ksu.edu.sa/"
+  has_api: false
+  levels: [PhD]
+  region: Middle East
+  countries: ["SA"]
+  notes: "KSU Deanship of Graduate Studies PhD initiative for Saudi and international students. Apply on the portal; deadlines change each cycle."
+
+- name: King Saud University external scholarships (Saudi Arabia)
+  url_template: "https://dar.ksu.edu.sa/en/overseas"
+  has_api: false
+  levels: [Bachelors, MS, PhD]
+  region: Middle East
+  countries: ["SA"]
+  stipend_info: "Free tuition plus a monthly stipend"
+  housing: "Free accommodation, depending on marital status"
+  source: "https://dar.ksu.edu.sa/en/overseas (checked 2026-11-29)"
+  notes: "For applicants living outside Saudi Arabia."
+
+- name: King Abdulaziz University international scholarships (Saudi Arabia)
+  url_template: "https://kau.edu.sa/en/page/international-student-scholarships"
+  has_api: false
+  levels: [Bachelors, MS, PhD]
+  region: Middle East
+  countries: ["SA"]
+  stipend_info: "Tuition, accommodation and living expenses"
+  source: "https://kau.edu.sa/en/page/international-student-scholarships (checked 2026-11-29)"
+  notes: "Graduate seats run through the Deanship of Graduate Studies (graduatestudies.kau.edu.sa did not resolve from scripted checks on 2026-11-29)."
 
 - name: MBZUAI admissions (UAE)
   url_template: "https://mbzuai.ac.ae/study/admission-process/"
   has_api: false
   levels: [MS, PhD]
   region: Middle East
-  notes: "AI university, fully funded. Site blocks plain scripted fetches; open via WebFetch or browser."
+  countries: ["AE"]
+  fetch: "blocked (HTTP 403 to scripts, 2026-11-29)"
+  notes: "AI university, fully funded. Open via WebFetch or a browser."
+
+- name: Khalifa University postgraduate scholarships (UAE)
+  url_template: "https://www.ku.ac.ae/scholarships-postgraduate"
+  has_api: false
+  levels: [MS, PhD]
+  region: Middle East
+  countries: ["AE"]
+  notes: "Postgraduate scholarship list for MSc and PhD. Check which ones are open to international applicants."
+
+- name: UAE University graduate admission (UAE)
+  url_template: "https://www.uaeu.ac.ae/en/admission/graduate/"
+  has_api: false
+  levels: [MS, PhD]
+  region: Middle East
+  countries: ["AE"]
+  notes: "College of Graduate Studies offers scholarships, fellowships and assistantships (uaeu.ac.ae/en/cgs). Its pages do not state international eligibility; ask before applying."
+
+- name: Hamad Bin Khalifa University admissions (Qatar)
+  url_template: "https://www.hbku.edu.qa/en/admissions"
+  has_api: false
+  levels: [MS, PhD]
+  region: Middle East
+  countries: ["QA"]
+  notes: "On 2026-11-29 the page listed a funding deadline (15 March 2027) for Qatari and resident applicants only. Confirm funding for international applicants with the college."
+
+- name: Qatar University graduate assistantships (Qatar)
+  url_template: "https://www.qu.edu.qa/en-us/Research/graduate-studies/prospective-students/Pages/graduate-assistants.aspx"
+  has_api: false
+  levels: [MS, PhD]
+  region: Middle East
+  countries: ["QA"]
+  fetch: "blocked (timeout and incomplete TLS chain to scripts, 2026-11-29)"
+  notes: "Competitive GA awards for newly admitted students, including applicants abroad. Applicants who already hold a job are not eligible. Some colleges publish their own GA pages."
+
+- name: Study Australia scholarships (Australia)
+  url_template: "https://www.studyaustralia.gov.au/en/plan-your-studies/scholarships"
+  has_api: false
+  levels: [Bachelors, MS, PhD]
+  region: Oceania
+  countries: ["AU"]
+  notes: "Government search across Australian scholarships. Start here, then go to each university page."
+
+- name: Research Training Program (Australia, via each university)
+  url_template: "https://www.education.gov.au/research-block-grants/research-training-program"
+  has_api: false
+  levels: [MS, PhD]
+  region: Oceania
+  countries: ["AU"]
+  fetch: "blocked (timeout to scripts, 2026-11-29)"
+  notes: "Federal fund, but universities run the RTP rounds. Apply through the graduate research scholarship page of each university; international rounds usually close months before domestic ones."
+
+- name: Australia Awards Scholarships (Australia)
+  url_template: "https://www.dfat.gov.au/people-to-people/australia-awards/australia-awards-scholarships"
+  has_api: false
+  levels: [Bachelors, MS, PhD]
+  region: Oceania
+  countries: ["AU"]
+  fetch: "blocked (timeout to scripts, 2026-11-29)"
+  notes: "DFAT awards for citizens of partner countries only; check the country profile. Recipients must return home after study, so no residency path."
 
 - name: FindAPhD (Australia)
   url_template: "https://www.findaphd.com/phds/australia/?Keywords={query}"
   has_api: false
   levels: [PhD]
   region: Oceania
-  notes: "Australian projects, many with RTP or university scholarships. Blocks scripted fetches; fetch individual pages on demand."
+  countries: ["AU"]
+  fetch: "blocked (HTTP 403 to scripts, 2026-11-29)"
+  notes: "Australian projects, many with RTP or university scholarships. Fetch single pages on demand."
+
+- name: New Zealand Government Scholarships (Manaaki)
+  url_template: "https://www.nzscholarships.govt.nz/"
+  has_api: false
+  levels: [Bachelors, MS, PhD]
+  region: Oceania
+  countries: ["NZ"]
+  notes: "MFAT scholarships for eligible countries; mfat.govt.nz scholarship links redirect here."
+
+- name: Study with New Zealand scholarships (NZ)
+  url_template: "https://www.studywithnewzealand.govt.nz/en/study-options/scholarships"
+  has_api: false
+  levels: [Bachelors, MS, PhD]
+  region: Oceania
+  countries: ["NZ"]
+  fetch: "rate-limited (HTTP 429 to scripts, 2026-11-29)"
+  notes: "Scholarship search across NZ universities, including university-funded doctoral scholarships."
 
 - name: FindAPhD (USA)
   url_template: "https://www.findaphd.com/phds/usa/?Keywords={query}"
   has_api: false
   levels: [PhD]
   region: North America
+  countries: ["US"]
+  fetch: "blocked (HTTP 403 to scripts, 2026-11-29)"
   notes: "US PhDs are usually funded by research or teaching assistantships; deadlines mostly December for the next autumn."
+
+- name: EducationUSA financial aid (USA)
+  url_template: "https://educationusa.state.gov/find-financial-aid"
+  has_api: false
+  levels: [Bachelors, MS, PhD]
+  region: North America
+  countries: ["US"]
+  fetch: "blocked (HTTP 403 to scripts, 2026-11-29)"
+  notes: "State Department guide to funding US study. Application fee waivers are set by each graduate school, so check the program admissions page or email the department."
+
+- name: FindAPhD (Canada)
+  url_template: "https://www.findaphd.com/phds/canada/?Keywords={query}"
+  has_api: false
+  levels: [PhD]
+  region: North America
+  countries: ["CA"]
+  fetch: "blocked (HTTP 403 to scripts, 2026-11-29)"
+  notes: "Canadian funded projects. Most Canadian PhDs fund students through the supervisor's grant, so contact supervisors early."
+
+- name: EduCanada scholarships for international students (Canada)
+  url_template: "https://www.educanada.ca/scholarships-bourses/non_can/index.aspx?lang=eng"
+  has_api: false
+  levels: [Bachelors, MS, PhD]
+  region: North America
+  countries: ["CA"]
+  notes: "Government of Canada list of scholarships open to non-Canadians."
 
 - name: CAPES (Brazil)
   url_template: "https://www.gov.br/capes/pt-br"
   has_api: false
   levels: [MS, PhD]
   region: South America
-  notes: "Brazilian federal agency that funds doctoral stipends. Pages are in Portuguese."
+  countries: ["BR"]
+  notes: "Federal agency that funds graduate stipends, mostly through each program's quota. Pages are in Portuguese."
+
+- name: CNPq (Brazil)
+  url_template: "https://www.gov.br/cnpq/pt-br"
+  has_api: false
+  levels: [MS, PhD]
+  region: South America
+  countries: ["BR"]
+  notes: "Federal research council that funds MS and PhD stipends, often through program quotas. cnpq.br redirects here. Pages are in Portuguese."
+
+- name: ANID (Chile)
+  url_template: "https://anid.cl/"
+  has_api: false
+  levels: [MS, PhD]
+  region: South America
+  countries: ["CL"]
+  notes: "National research agency that runs doctoral scholarship calls. Pages are in Spanish. Read each call for nationality or residency rules before applying."
+
+- name: SECIHTI, formerly CONAHCYT (Mexico)
+  url_template: "https://secihti.mx/"
+  has_api: false
+  levels: [MS, PhD]
+  region: North America
+  countries: ["MX"]
+  notes: "Federal science agency (renamed from CONAHCYT; conahcyt.mx still loads). Funds stipends for students in its accredited graduate programs. Pages are in Spanish."
 
 # --- Programmatic APIs (used by professors.py only) ---
 
@@ -206,7 +415,7 @@
   url_template: "https://api2.openreview.net/notes/search?term={query}"
   has_api: true
   levels: [MS, PhD]
-  region: Europe
+  region: Global
   notes: >
     Used by professors.py only. Public read API, no key required, no ToS
     concerns — this is the one component in this repo that makes its own
@@ -216,7 +425,7 @@
   url_template: "https://api.openalex.org/authors?search={query}"
   has_api: true
   levels: [MS, PhD]
-  region: Europe
+  region: Global
   notes: >
     Used by professors.py to enrich last authors with h-index, works count,
     and institution/country. Free, public, no key required (set a mailto in
