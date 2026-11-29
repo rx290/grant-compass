@@ -11,7 +11,7 @@
   <img alt="Python 3.10+" src="https://img.shields.io/badge/python-3.10%2B-blue">
   <img alt="Built for Claude Code" src="https://img.shields.io/badge/built%20for-Claude%20Code-5A67D8">
   <img alt="PRs Welcome" src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg">
-  <img alt="Tests" src="https://img.shields.io/badge/tests-9%2F9%20passing-success">
+  <img alt="Tests" src="https://img.shields.io/badge/tests-38%2F38%20passing-success">
 </p>
 
 <p align="center">
@@ -38,7 +38,7 @@
 
 I went looking for something that could find fully-funded study options matched to my grades and field, and came up mostly empty. There are a handful of "PhD finder" repos on GitHub, but they all had a problem for me: one only covers professors in the US, UK, Canada and Australia, one needs its own paid LLM key plus a Feishu account just to rank a list, and none of them know what a funding scheme is or care what level you're applying at. Bachelor's students especially seem to get ignored by every one of these tools, even though there's just as much scholarship money out there for undergrad as there is for a PhD.
 
-So I read through all three, kept the parts worth keeping, threw out the two repos' code entirely since neither one has a license (more on that below), and built this instead. It's not tied to any one degree level or, really, any one continent. Europe is just the default because that's what I needed first, and it's where the source list is deepest right now.
+So I read through all three, kept the parts worth keeping, threw out the two repos' code entirely since neither one has a license (more on that below), and built this instead. It's not tied to any one degree level or, really, any one continent. Europe is just the default because that's what I needed first, and it's where the source list is deepest. Since then I've added the Gulf (Saudi Arabia, UAE, Qatar), Australia and New Zealand, the US and Canada, and Brazil, Chile and Mexico, because I kept getting asked about them.
 
 ## What it actually does
 
@@ -48,15 +48,23 @@ The scoring part matters more than it sounds like it should. Most of these lists
 
 It checks the big aggregator sites first (Scholarshipportal, Bachelorsportal, Mastersportal, PhDportal, European Funding Guide) since each of those already lists thousands of individual scholarships in one place, then works through the named schemes (DAAD, Erasmus and Erasmus Mundus, MSCA, EURAXESS, Stipendium Hungaricum, Türkiye Bursları) and a few national job boards to fill in anything the aggregators missed.
 
+Outside Europe I went with official pages over aggregators: KAUST, KFUPM, King Saud and King Abdulaziz in Saudi Arabia, MBZUAI, Khalifa and UAEU in the UAE, HBKU and Qatar University, Study Australia and the RTP, the NZ government scholarships, EducationUSA, EduCanada, CAPES, CNPq, ANID and SECIHTI. I checked every one of those URLs on 29 Nov 2026. A few of them (MBZUAI, FindAPhD, EducationUSA, Qatar University, the Australian government pages) refuse or time out on scripted requests, so those entries carry a `fetch` note saying so. Where a page actually states the stipend or housing, I copied that into the entry along with the page it came from, and nowhere else.
+
+### Picking countries
+
+`countries` in your config takes regions (Europe, Middle East, Asia, Oceania, North America, South America, Africa), country names, or ISO-2 codes, mixed however you like. `exclude_countries` gets subtracted after that. So if you want Asia but not China, you write `countries: [Asia]` and `exclude_countries: [China]`. The tool itself never leaves a country out on its own; that's your call. If you type a place it doesn't recognise, it tells you instead of quietly searching a smaller area.
+
 ## Example output
 
 This is what lands in `output/report.md` after a run. (The rows below are for illustration, not a hardcoded answer, real ones come from a live search.)
 
-| name | type | source | country_code | gpa_fit | match_score | deadline | url |
-|---|---|---|---|---|---|---|---|
-| EMARO+ Erasmus Mundus Robotics | MS | Erasmus Mundus Joint Masters Catalogue | EU | meets_minimum | 1.0 | 2027-01-15 | eacea.ec.europa.eu/... |
-| Dr. A. Visser, Robotics & Embedded AI | PI | OpenReview/OpenAlex PI match | NL | meets_minimum | 0.75 | — | openalex.org/... |
-| DAAD EPOS Postgraduate Scholarship | PhD | DAAD Scholarship Database | DE | borderline | 0.6 | 2026-10-31 | daad.de/... |
+| name | type | source | country_code | gpa_fit | match_score | deadline | pay | url |
+|---|---|---|---|---|---|---|---|---|
+| EMARO+ Erasmus Mundus Robotics | MS | Erasmus Mundus Joint Masters Catalogue | EU | meets_minimum | 1.0 | 2027-01-15 | EUR 1,400/month | eacea.ec.europa.eu/... |
+| Dr. A. Visser, Robotics & Embedded AI | PI | OpenReview/OpenAlex PI match | NL | meets_minimum | 0.75 | unknown |  | openalex.org/... |
+| KAUST Fellowship PhD | PhD | KAUST Fellowship (Saudi Arabia) | SA | borderline | 0.6 | 2027-01-15 | USD 25,000-30,000/yr | admissions.kaust.edu.sa/... |
+
+Under that table there's an "Upcoming deadlines" section: every result whose deadline is still ahead, soonest first, plus a count of the ones with no date I could read so you know to check them by hand. The pay column only appears when at least one result actually has a pay figure.
 
 That's the whole answer. No "Great question!", no re-explaining what a scholarship is, no filler before or after the table.
 
@@ -84,7 +92,9 @@ cd grant-compass
 pip install -e .
 
 grantcompass init            # copies config.example.yaml -> config.local.yaml (gitignored)
-$EDITOR config.local.yaml    # country/countries (default: Europe), degree level(s), field, grade + scale
+$EDITOR config.local.yaml    # countries or regions (default: Europe), exclude_countries, degree level(s), field, grade + scale
+
+grantcompass sources         # the sources.yaml entries that fit your countries and degree level
 
 grantcompass professors      # deterministic OpenAlex works search (any country), no LLM (MS/PhD only)
 # program/funding listings need live web access, see "Inside Claude Code" below,
@@ -112,12 +122,15 @@ src/grantcompass/
                   # (Scholarshipportal/Bachelorsportal/Mastersportal/PhDportal/European Funding
                   # Guide) first, then DAAD, Erasmus/Erasmus Mundus, MSCA, EURAXESS, national
                   # schemes, national job boards
-  professors.py   # OpenReview -> last author -> OpenAlex enrichment -> filtered to Europe
+  regions.py      # region/country/ISO-2 resolution and exclude_countries, used by everything that filters by place
+  sources.py      # picks the sources.yaml entries that fit your countries and degree level
+  professors_openalex.py  # OpenAlex works search -> last authors in your countries -> h-index
+  professors.py   # fallback: OpenReview -> last author -> OpenAlex enrichment -> your countries
   score.py        # grade-eligibility + keyword-match scoring, pure functions, unit tested, no I/O beyond JSON
-  report.py       # scored.json -> output/report.md (compact) + output/full_results.csv (complete)
-  cli.py          # `grantcompass init|professors|score|report`
+  report.py       # scored.json -> output/report.md (top N + upcoming deadlines) + output/full_results.csv
+  cli.py          # `grantcompass init|sources|professors|score|report`
 .claude/skills/grant-compass/SKILL.md   # the Claude Code skill definition, token-budget rules and onboarding questions live here
-tests/test_score.py                     # grade-fit + keyword-match logic, no network
+tests/                                  # scoring, region filtering, source selection, sources.yaml sanity, report; no network
 ```
 
 `config.local.yaml`, `data/`, and `output/` are gitignored. Your name, grade, and search results never get committed to this repo.
@@ -134,10 +147,11 @@ tests/test_score.py                     # grade-fit + keyword-match logic, no ne
 
 - [ ] RSS-based ingestion where it's available (EURAXESS supports `&format=rss` on saved searches) to cut down on live WebFetch calls
 - [ ] A `grantcompass watch` mode for periodic re-runs (through `/loop` in Claude Code, say) that diffs against the last run and only surfaces what's new
-- [ ] Deadline-aware sorting once more sources actually expose structured deadline data
+- [x] Upcoming deadlines view in the report (sorting still depends on sources giving a real date)
 - [ ] Per-region sub-registries (Nordic, DACH, Benelux) as the source list grows past what one file can hold cleanly
 - [ ] A `grantcompass export --ics` command to drop deadlines straight into a calendar
-- [ ] Extending past Europe: Fulbright, Chevening, Commonwealth, Gates Cambridge, MEXT, Australia Awards, all of it slots into the same `region` tag that's already in `sources.yaml`, so this is new entries and a filter, not a rewrite
+- [x] Region and country filtering past Europe, with exclusions (Middle East, Oceania, the Americas so far)
+- [ ] More non-Europe sources: Fulbright, Chevening, Commonwealth, Gates Cambridge, MEXT, and anything in Asia and Africa, which have no entries yet
 - [ ] Community-contributed `sources.yaml` entries for fields outside CS/engineering
 - [ ] Basic CI once there's more than one contributor to it
 
