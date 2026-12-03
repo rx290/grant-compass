@@ -103,6 +103,19 @@ bash setup.sh     # symlinks .claude/skills/grant-compass into ~/.claude/skills/
 
 Then just ask something like *"find funded robotics scholarships in Germany"* or *"find a funded bachelor's in computer engineering, I'm open to anywhere in Europe."* If you haven't set up a profile yet, Claude will ask you directly instead of guessing, country, degree level, field, grade, then write it to `config.local.yaml`, run the deterministic steps, and only do the live web search itself. The full logic is in [`SKILL.md`](.claude/skills/grant-compass/SKILL.md) if you want to see exactly what it's told to do.
 
+## Noticeboard (weekly robot)
+
+GrantCompass also keeps a small noticeboard of funded routes that Pakistani students can actually apply to: DAE and diplomas, free skill courses, fellowships, internships, bachelor's, master's and PhD, in Pakistan (HEC, BISP, PEEF, BEEF, NAVTTC, PSDF, university need-based aid) and abroad. It feeds the noticeboard in my study app, Ensei.
+
+- `noticeboard/listings.json` holds the listings. Every fact comes with a short quote copied from the official page, and anything a page doesn't say is marked as not stated instead of guessed.
+- `.github/workflows/noticeboard.yml` runs every Monday. It fetches each official page politely (robots.txt, one request per site every 3 seconds), checks that every quote is still there, flags pages that changed, lists new links on a few official index pages as leads, and publishes a versioned pack to the `noticeboard-data` branch (`manifest.json` with size and SHA-256, `packs/noticeboard-<version>.json`, `report.md`).
+- The robot never rewrites a fact on its own. A changed page gets flagged and I fix the listing by hand.
+
+```bash
+python -m grantcompass.noticeboard validate
+python -m grantcompass.noticeboard refresh --out site
+```
+
 ## Architecture
 
 ```
