@@ -1,0 +1,50 @@
+# Weekly noticeboard robot (free: public repo, GitHub-hosted runner, no secrets).
+# Plain words: every Monday it opens each official programme page named in noticeboard/listings.json (politely: robots.txt,
+# one request per site every 3 seconds), checks that every quoted fact is still on its page, notes new links on a few official
+# index pages, and publishes a new versioned pack to the `noticeboard-data` branch. The Ensei app downloads
+# https://raw.githubusercontent.com/rx290/grant-compass/noticeboard-data/manifest.json and the pack it names (size and SHA-256 checked).
+# The robot never rewrites a fact: a changed page is only flagged (status "changed") and listed in report.md for a person.
+name: Noticeboard refresh
+
+on:
+  schedule:
+    - cron: "17 2 * * 1"     # Mondays 02:17 UTC (07:17 in Pakistan)
+  workflow_dispatch:
+
+concurrency:
+  group: noticeboard
+  cancel-in-progress: false
+
+permissions:
+  contents: write            # push to the noticeboard-data branch with the built-in token
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Last published data
+        run: |
+          git fetch --depth=1 origin noticeboard-data:noticeboard-data || true
+          if git rev-parse --verify -q noticeboard-data >/dev/null; then git worktree add site noticeboard-data; else mkdir site; fi
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Tools
+        run: |
+          sudo apt-get install -y -q poppler-utils >/dev/null
+          pip install -q -e .
+      - name: Tests
+        run: pip install -q pytest && pytest -q tests/test_noticeboard.py
+      - name: Fetch, check, build
+        run: python -m grantcompass.noticeboard refresh --out site --cache .nb-cache
+      - name: Publish
+        working-directory: site
+        run: |
+          git config user.name "noticeboard-robot"
+          git config user.email "noticeboard-robot@users.noreply.github.com"
+          if [ ! -d .git ] && [ ! -f .git ]; then git init -q -b noticeboard-data && git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"; fi
+          git add -A
+          git commit -q -m "Noticeboard pack $(python3 -c 'import json;print(json.load(open("manifest.json"))["latest"]["version"])')" || exit 0
+          git push origin HEAD:noticeboard-data
