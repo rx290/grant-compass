@@ -1,0 +1,2288 @@
+{
+ "format": "ENB1",
+ "version": "20261203T1230Z",
+ "generated": "2026-12-03",
+ "baseline": "2026-12-03",
+ "source": "https://github.com/rx290/grant-compass",
+ "rule": "Facts only from official pages, each with a quote. Unknown = not stated. Dates change every year: check the official link.",
+ "listings": [
+  {
+   "id": "hec-need-based",
+   "title": "HEC Need Based Scholarship",
+   "provider": "Higher Education Commission (HEC), Pakistan",
+   "levels": [
+    "bs"
+   ],
+   "fields": [
+    "any"
+   ],
+   "country": "PK",
+   "region": "pakistan",
+   "funding": "tuition",
+   "covered": "The university fee, plus a stipend of Rs 6,000 a month for the whole programme. Money is paid through the university, not by HEC directly.",
+   "eligibility": "Students in financial need admitted on merit to a 4 or 5 year undergraduate programme at an HEC-selected public university. Students already enrolled can also apply. Self-finance admissions are not eligible.",
+   "pakistan": "named",
+   "language": {
+    "status": "unknown",
+    "note": null
+   },
+   "deadline": {
+    "date": null,
+    "months": [],
+    "note": null
+   },
+   "url": "https://www.hec.gov.pk/english/scholarshipsgrants/NBS/Pages/default.aspx",
+   "apply": [
+    "Get admission on merit to an approved programme at a participating public university.",
+    "Get the scholarship form from the university's Financial Aid Office, or download it from the HEC page.",
+    "Hand the form and supporting documents to the same Financial Aid Office. HEC does not accept forms directly."
+   ],
+   "evidence": {
+    "covered": "every grantee will be paid Rs.6000/- stipend per month for the complete program",
+    "eligibility": "Students in financial need who are already enrolled in participating institutions are also eligible to apply.",
+    "pakistan": "HEC-selected public sector Pakistani universities",
+    "fields": "All disciplines will be kept open."
+   },
+   "unknown": [
+    "language",
+    "deadline"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "bisp-undergrad",
+   "title": "BISP Scholarships for Undergraduates (Benazir Undergraduate Scholarship)",
+   "provider": "BISP with the Higher Education Commission (HEC)",
+   "levels": [
+    "bs"
+   ],
+   "fields": [
+    "any"
+   ],
+   "country": "PK",
+   "region": "pakistan",
+   "funding": "tuition",
+   "covered": "Semester tuition fee as charged, and Rs 40,000 a year, as listed on the HEC page.",
+   "eligibility": "Newly admitted students who got a merit seat at an HEC-recognised public university and meet the need criteria. Not for students with another scholarship, private universities, affiliated colleges, distance, evening or self-finance programmes, or associate degrees.",
+   "pakistan": "named",
+   "language": {
+    "status": "unknown",
+    "note": "The HEC FAQ says there is no test for this scholarship."
+   },
+   "deadline": {
+    "date": null,
+    "months": [],
+    "note": "The HEC page says the scholarship portal is currently closed."
+   },
+   "url": "https://www.hec.gov.pk/english/scholarshipsgrants/Ehsaas/Pages/default.aspx",
+   "apply": [
+    "Fill the online application form on the HEC portal (ehsaas.hec.gov.pk) when it opens.",
+    "Print it and hand it with the supporting documents (CNIC or B-Form, parents' CNIC, income proof, utility bills, photo) to your university's Financial Aid Office.",
+    "Do not send the hard copy to HEC or BISP."
+   ],
+   "evidence": {
+    "covered": "Semester Tuition Fee as per actual Rs.40,000/- per annum",
+    "eligibility": "Students fulfilling criteria of need and provide authentic information required under the Project's policy.",
+    "pakistan": "HEC recognized public sector university",
+    "fields": "Degree programs allowed by the HEC.",
+    "deadline": "The scholarship portal is currently closed",
+    "language": "No, there will be no test conducted for Benazir Scholarship."
+   },
+   "unknown": [
+    "language"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "beef-out-of-province",
+   "title": "BEEF Out of Province Scholarships Scheme",
+   "provider": "Balochistan Education Endowment Fund (BEEF)",
+   "levels": [
+    "bs",
+    "ms"
+   ],
+   "fields": [],
+   "country": "PK",
+   "region": "pakistan",
+   "funding": "unknown",
+   "covered": null,
+   "eligibility": "Students with a Balochistan domicile studying at public institutions in Punjab, Sindh, KP, AJK, Gilgit Baltistan or Islamabad, with at least 60% marks or 3.0 CGPA. Not for students with another scholarship or at private institutions.",
+   "pakistan": "named",
+   "language": {
+    "status": "unknown",
+    "note": null
+   },
+   "deadline": {
+    "date": null,
+    "months": [],
+    "note": null
+   },
+   "url": "https://beef.org.pk/out-of-province-new/",
+   "apply": [
+    "Apply through the Focal Person or Financial Aid Office of your institution. Individual forms are not accepted.",
+    "Attach your transcript or result and your CNIC or B-Form to the BEEF Scholarship Application Form."
+   ],
+   "evidence": {
+    "eligibility": "Having Secured at least 60% marks or 3GPA/CGPA",
+    "pakistan": "Local/Domiciled students of Balochistan enrolled in Pakistan based Public Sector Institutions situated outside"
+   },
+   "unknown": [
+    "covered",
+    "language",
+    "deadline",
+    "fields"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "beef-dae",
+   "title": "BEEF Scholarship for DAE students",
+   "provider": "Balochistan Education Endowment Fund (BEEF)",
+   "levels": [
+    "dae"
+   ],
+   "fields": [
+    "engineering"
+   ],
+   "country": "PK",
+   "region": "pakistan",
+   "funding": "unknown",
+   "covered": null,
+   "eligibility": "Students of Balochistan enrolled in a 3 year Diploma of Associate Engineering (DAE) with at least 60% marks in the previous year's exam, and no other scholarship.",
+   "pakistan": "named",
+   "language": {
+    "status": "unknown",
+    "note": null
+   },
+   "deadline": {
+    "date": null,
+    "months": [],
+    "note": null
+   },
+   "url": "https://beef.org.pk/dae/",
+   "apply": [
+    "Fill the BEEF Scholarship Form and get it verified by the Principal or Focal Person of your technical institute.",
+    "Attach the documents the BEEF page lists and submit through the institute."
+   ],
+   "evidence": {
+    "eligibility": "are eligible to apply if the obtained marks in previous Year Exam are not less than 60% and are not availing any other scholarship",
+    "pakistan": "Students of Balochistan currently enrolled in Technical Education for Diploma of Associate Engineering DAE (03 Years Program)",
+    "fields": "Diploma of Associate Engineering DAE"
+   },
+   "unknown": [
+    "covered",
+    "language",
+    "deadline"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "peef-pbte",
+   "title": "PEEF Scholarships for PBTE students (DAE, D.Com and technical)",
+   "provider": "Punjab Educational Endowment Fund (PEEF) with the Punjab Board of Technical Education",
+   "levels": [
+    "dae",
+    "diploma",
+    "bs"
+   ],
+   "fields": [
+    "engineering",
+    "business",
+    "trades"
+   ],
+   "country": "PK",
+   "region": "pakistan",
+   "funding": "stipend",
+   "covered": "A scholarship stipend, paid twice a year through your institution.",
+   "eligibility": "Passed the Matric-Tech, commercial or technical PBTE exam with at least 60% marks, admitted full time in the same year, parents' monthly income Rs 60,000 or less (BPS 1 to 4 children exempt). Special quota for minorities and some other groups.",
+   "pakistan": "named",
+   "language": {
+    "status": "unknown",
+    "note": null
+   },
+   "deadline": {
+    "date": null,
+    "months": [],
+    "note": null
+   },
+   "url": "https://www.peef.org.pk/pbte",
+   "apply": [
+    "You do not apply yourself: PBTE shortlists students from the annual exam results and posts the PEEF form to your home or school.",
+    "Fill the form and return it to the Secretary or Focal Person at PBTE."
+   ],
+   "evidence": {
+    "covered": "The scholarship stipend is released paid on bi-annual basis through the institutions where the students are currently enrolled",
+    "eligibility": "Secured at least 60% marks in the above mentioned examination",
+    "pakistan": "allocated a quota of 468 scholarships for the students of Punjab Board of Technical Education (PBTE)",
+    "fields": "Intermediate (D.Com, DAE, F.A, ICS, etc)"
+   },
+   "unknown": [
+    "language",
+    "deadline"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "peef-outreach",
+   "title": "PEEF Outreach Scholarships (Intermediate and Graduation)",
+   "provider": "Punjab Educational Endowment Fund (PEEF)",
+   "levels": [
+    "school",
+    "bs"
+   ],
+   "fields": [
+    "any"
+   ],
+   "country": "PK",
+   "region": "pakistan",
+   "funding": "unknown",
+   "covered": null,
+   "eligibility": "Needy, high scoring students who passed Matric or Intermediate from a Punjab board or FBISE, admitted full time in the same year, with parents' monthly income Rs 60,000 or less and no other scholarship.",
+   "pakistan": "named",
+   "language": {
+    "status": "unknown",
+    "note": null
+   },
+   "deadline": {
+    "date": null,
+    "months": [],
+    "note": "No advertisement: PEEF contacts top students itself using board results."
+   },
+   "url": "https://www.peef.org.pk/outreach-scholarships",
+   "apply": [
+    "Score well in your Matric or Intermediate annual exam: PEEF gets the results from the boards and contacts eligible students.",
+    "Fill and return the form PEEF sends you."
+   ],
+   "evidence": {
+    "eligibility": "Declared monthly income of parents (from all sources) is equal to or less than PKR. 60,000/-",
+    "pakistan": "Board of Intermediate and Secondary Education (BISE) Punjab or Federal Board of Intermediate and Secondary Education (FBISE)",
+    "deadline": "No advertisements are released to seek applications for scholarships",
+    "fields": "These scholarships are awarded to needy & talented students to pursue higher education"
+   },
+   "unknown": [
+    "covered",
+    "language"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "peef-special-quota",
+   "title": "PEEF Special Quota Scholarships (Intermediate and Graduation)",
+   "provider": "Punjab Educational Endowment Fund (PEEF)",
+   "levels": [
+    "school",
+    "bs"
+   ],
+   "fields": [
+    "any"
+   ],
+   "country": "PK",
+   "region": "pakistan",
+   "funding": "unknown",
+   "covered": null,
+   "eligibility": "Students in a special quota group, such as children of government employees in BPS 1 to 4, students of a minority religion, or children of civilians martyred in terrorist attacks.",
+   "pakistan": "named",
+   "language": {
+    "status": "unknown",
+    "note": null
+   },
+   "deadline": {
+    "date": null,
+    "months": [],
+    "note": "A newspaper advertisement invites online applications within a due date."
+   },
+   "url": "https://www.peef.org.pk/specialquota-scholarship",
+   "apply": [
+    "Watch for the PEEF newspaper advertisement and apply online on the PEEF student portal.",
+    "If shortlisted, fill the form PEEF posts to your home and send it back.",
+    "The scholarship is paid through your institution."
+   ],
+   "evidence": {
+    "eligibility": "Children of government employees of BPS 1-4",
+    "pakistan": "Special Quota Scholarships for Intermediate and Graduation",
+    "deadline": "Newspaper advertisement is released and applications are invited from students to apply online with in due date.",
+    "fields": "Special Quota Intermediate and Graduation Level Scholarships"
+   },
+   "unknown": [
+    "covered",
+    "language"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "peef-cmms",
+   "title": "PEEF Chief Minister Merit Scholarships: PhD abroad",
+   "provider": "Punjab Educational Endowment Fund (PEEF), Government of the Punjab",
+   "levels": [
+    "phd"
+   ],
+   "fields": [
+    "stem",
+    "social",
+    "arts"
+   ],
+   "country": "PK",
+   "region": "pakistan",
+   "funding": "full",
+   "covered": "Fully funded: tuition, boarding and lodging, health insurance and airfare, for a PhD at a top 50 university (QS, by subject).",
+   "eligibility": "All Pakistani nationals with a PhD offer from a top 50 university, at least 60% marks throughout, monthly family income Rs 200,000 or less, age 35 or under, and no earlier foreign scholarship. Most seats are for Punjab, 10% for other provinces.",
+   "pakistan": "named",
+   "language": {
+    "status": "unknown",
+    "note": null
+   },
+   "deadline": {
+    "date": "2025-04-30",
+    "months": [
+     4
+    ],
+    "note": "The last round said: apply before 30 April 2025."
+   },
+   "url": "https://www.peef.org.pk/cmms",
+   "apply": [
+    "Get a PhD admission offer from a top 50 university (QS subject ranking) first.",
+    "Apply to PEEF online before the deadline in the call."
+   ],
+   "evidence": {
+    "covered": "PhD Scholarships awarded under CMMS are fully funded and cover the following costs:",
+    "eligibility": "Declared monthly family income (including self, spouse and parents) is equal to or less than PKR. 200,000/-",
+    "pakistan": "All Pakistani nationals, both males and females are eligible to apply.",
+    "deadline": "Apply Before: 30 Apr 2025",
+    "fields": "80 % scholarships are reserved for Science disciplines"
+   },
+   "unknown": [
+    "language"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "bisp-taleemi-wazaif",
+   "title": "Benazir Taleemi Wazaif (school stipends)",
+   "provider": "Benazir Income Support Programme (BISP)",
+   "levels": [
+    "school"
+   ],
+   "fields": [
+    "any"
+   ],
+   "country": "PK",
+   "region": "pakistan",
+   "funding": "stipend",
+   "covered": "A cash stipend every quarter: primary Rs 1,500 (boys) or Rs 2,000 (girls), secondary Rs 2,500 or Rs 3,000, higher secondary Rs 3,500 or Rs 4,000, and a one-time Rs 3,000 bonus when a girl completes primary.",
+   "eligibility": "Children of active BISP Kafalat families: age 4 to 12 for primary, 8 to 18 for secondary, 13 to 22 for higher secondary. The child must be admitted in school or college and attend at least 70% of school days each quarter.",
+   "pakistan": "named",
+   "language": {
+    "status": "unknown",
+    "note": null
+   },
+   "deadline": {
+    "date": null,
+    "months": [],
+    "note": null
+   },
+   "url": "https://bisp.gov.pk/Detail/YzNlY2Q2ZGYtNjIwZS00MjNiLWFhMmEtZGM5NWNkMjZhMjQ3",
+   "apply": [
+    "The mother (BISP beneficiary) visits a BISP enrolment camp or field office with the child.",
+    "Bring her CNIC, the child's B-Form or CRC from NADRA, and the school or college admission slip verified by the teacher."
+   ],
+   "evidence": {
+    "covered": "A one-time graduation bonus of Rs.3,000/- is part of Benazir Education Stipends program to encourage girls to complete primary education.",
+    "eligibility": "A beneficiary child must attend school/college for at least 70 percent of the school/college effective days within a quarter",
+    "pakistan": "Conditional Cash Transfer Programme for education of children of BISP active Kafalat beneficiaries up to higher secondary level",
+    "fields": "an eligible child has to be admitted in school/college of any district of the country"
+   },
+   "unknown": [
+    "language",
+    "deadline"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "navttc-free-skills",
+   "title": "NAVTTC free skills training (PM Youth Skills Development and other programmes)",
+   "provider": "National Vocational and Technical Training Commission (NAVTTC)",
+   "levels": [
+    "short"
+   ],
+   "fields": [
+    "trades",
+    "it"
+   ],
+   "country": "PK",
+   "region": "pakistan",
+   "funding": "free",
+   "covered": "Free courses with NVQF certification and job placement support, in trades such as AC technician, accounting, AI and machine learning, and many more.",
+   "eligibility": "Age 18 to 35, Matric or above.",
+   "pakistan": "named",
+   "language": {
+    "status": "unknown",
+    "note": null
+   },
+   "deadline": {
+    "date": null,
+    "months": [],
+    "note": null
+   },
+   "url": "https://navttc.gov.pk/student/",
+   "apply": [
+    "Check the programmes that are open on the NAVTTC student page.",
+    "Apply online through the NSIS portal (nsis.navttc.gov.pk)."
+   ],
+   "evidence": {
+    "covered": "Free courses, NVQF certification, and guaranteed job placement support.",
+    "eligibility": "Age 18-35, Matric+",
+    "pakistan": "Government programs currently accepting applications.",
+    "fields": "a free, NVQF-certified competency-based course"
+   },
+   "unknown": [
+    "language",
+    "deadline"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "navttc-skills-tomorrow",
+   "title": "NAVTTC Skills for Tomorrow",
+   "provider": "National Vocational and Technical Training Commission (NAVTTC)",
+   "levels": [
+    "short"
+   ],
+   "fields": [
+    "it",
+    "trades"
+   ],
+   "country": "PK",
+   "region": "pakistan",
+   "funding": "free",
+   "covered": "Free full-time training (3 to 6 months) in high-demand technical trades, with international certification and job placement support.",
+   "eligibility": "Pakistani citizens with a CNIC, age 18 to 35, Matric or equivalent, medically fit and free for full-time training. Unemployed youth get preference. 30% of seats for women, 5% for persons with disabilities.",
+   "pakistan": "named",
+   "language": {
+    "status": "unknown",
+    "note": null
+   },
+   "deadline": {
+    "date": null,
+    "months": [],
+    "note": "Applications for this cycle are closed. The next intake will be announced on the page."
+   },
+   "url": "https://navttc.gov.pk/skills-of-tomorrow/",
+   "apply": [
+    "Watch the Skills for Tomorrow page for the next intake.",
+    "Keep your CNIC and Matric certificate ready."
+   ],
+   "evidence": {
+    "covered": "Free training, international certification, and guaranteed job placement support.",
+    "eligibility": "Applicants must be between 18 to 35 years of age at the time of application.",
+    "pakistan": "Must be a Pakistani citizen with a valid CNIC",
+    "deadline": "Applications for this cycle are closed. The next intake will be announced here.",
+    "fields": "equip Pakistani youth with internationally recognized technical skills"
+   },
+   "unknown": [
+    "language"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "digiskills",
+   "title": "DigiSkills.pk free online courses",
+   "provider": "DigiSkills Training Program (Ignite and Virtual University)",
+   "levels": [
+    "short"
+   ],
+   "fields": [
+    "it",
+    "business"
+   ],
+   "country": "XX",
+   "region": "online",
+   "funding": "free",
+   "covered": "25 online courses (freelancing and digital skills) completely free, with an e-certificate from VU and Ignite when you watch the course videos on the LMS.",
+   "eligibility": null,
+   "pakistan": "named",
+   "language": {
+    "status": "unknown",
+    "note": null
+   },
+   "deadline": {
+    "date": null,
+    "months": [],
+    "note": "Batch 05 started on 1 December 2026 and its seats are full. Watch the site for the next batch."
+   },
+   "url": "https://digiskills.pk/",
+   "apply": [
+    "Register on digiskills.pk when the next batch opens.",
+    "Watch the weekly videos on the LMS to qualify for the e-certificate."
+   ],
+   "evidence": {
+    "covered": "offering 25 online courses completely free of cost",
+    "pakistan": "the largest Training Program in Pakistan offering best Free Online Courses in freelancing Skills",
+    "deadline": "Batch-05 of DigiSkills.pk 3.0 has commenced on December 01, 2026",
+    "fields": "Free Online Courses in freelancing Skills"
+   },
+   "unknown": [
+    "eligibility",
+    "language"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "psdf",
+   "title": "PSDF free skills training in Punjab",
+   "provider": "Punjab Skills Development Fund (PSDF)",
+   "levels": [
+    "short"
+   ],
+   "fields": [
+    "trades",
+    "it",
+    "agriculture",
+    "business"
+   ],
+   "country": "PK",
+   "region": "pakistan",
+   "funding": "free",
+   "covered": "PSDF pays for training in 250+ demand-driven trades across 8 sectors at over 2,500 locations, including online Coursera courses.",
+   "eligibility": null,
+   "pakistan": "named",
+   "language": {
+    "status": "unknown",
+    "note": null
+   },
+   "deadline": {
+    "date": null,
+    "months": [],
+    "note": null
+   },
+   "url": "https://psdf.org.pk/",
+   "apply": [
+    "Use 'Find a Training Course in Your City' on the PSDF site.",
+    "Call the PSDF helpline 0800-HUNAR (48627) for help."
+   ],
+   "evidence": {
+    "covered": "It funds training for over 80,000 youth every year in 250+ demand-driven trades",
+    "pakistan": "PSDF was set up in 2010 as Pakistan's largest skills development fund.",
+    "fields": "Choose from over 250 demand driven trades across 8 sectors"
+   },
+   "unknown": [
+    "eligibility",
+    "language",
+    "deadline"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "lums-nop",
+   "title": "LUMS National Outreach Programme (NOP)",
+   "provider": "Lahore University of Management Sciences (LUMS)",
+   "levels": [
+    "bs"
+   ],
+   "fields": [
+    "any"
+   ],
+   "country": "PK",
+   "region": "pakistan",
+   "funding": "full",
+   "covered": "Comprehensive financial assistance for undergraduate study at LUMS, plus academic preparation and a summer coaching session.",
+   "eligibility": "Academically exceptional students from across Pakistan with outstanding Matric and FA/FSc results, whatever their family's money situation.",
+   "pakistan": "named",
+   "language": {
+    "status": "unknown",
+    "note": null
+   },
+   "deadline": {
+    "date": "2027-02-23",
+    "months": [
+     2
+    ],
+    "note": "NOP application deadline: 23 February 2027."
+   },
+   "url": "https://nop.lums.edu.pk/",
+   "apply": [
+    "Fill the NOP online application on nop.lums.edu.pk before the deadline.",
+    "If shortlisted, take part in the assessments and the NOP summer coaching session."
+   ],
+   "evidence": {
+    "covered": "Students selected as NOP scholars receive comprehensive financial assistance to support their education.",
+    "eligibility": "identifies academically exceptional students with outstanding Matriculation and FA/FSc results",
+    "pakistan": "extending access to world-class education to talented students across Pakistan",
+    "deadline": "Deadline: Feburary 23, 2027",
+    "fields": "providing them with the opportunity to pursue undergraduate studies at LUMS"
+   },
+   "unknown": [
+    "language"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "nust-need-based",
+   "title": "NUST Need Based Financial Aid",
+   "provider": "National University of Sciences and Technology (NUST)",
+   "levels": [
+    "bs",
+    "ms"
+   ],
+   "fields": [
+    "any"
+   ],
+   "country": "PK",
+   "region": "pakistan",
+   "funding": "varies",
+   "covered": "Need-based scholarships covering part or all of academic costs (up to 4 years for undergraduates, 2 for master's), interest-free loans, and fee instalments.",
+   "eligibility": "Students admitted on merit who are in financial need. You must also apply for outside scholarships (HEC, PEEF, BEEF, SEEF and others) and show proof.",
+   "pakistan": "named",
+   "language": {
+    "status": "unknown",
+    "note": null
+   },
+   "deadline": {
+    "date": null,
+    "months": [],
+    "note": "Submit the aid form (NFAAF) by the same due date as your online admission form."
+   },
+   "url": "https://nust.edu.pk/admissions/scholarships/need-based-financial-aid/",
+   "apply": [
+    "Submit the online NUST Need Based Financial Aid Application Form (NFAAF) with soft copies of documents, by the admission form due date.",
+    "Send hard copies to the Financial Aid Office when it emails you.",
+    "Check your email, including spam, for the aid decision in July or August."
+   ],
+   "evidence": {
+    "covered": "Covering Partial / Full academic expenditures for Partial / full duration of the studies",
+    "eligibility": "it is mandatory for candidates to apply for external scholarships",
+    "pakistan": "Few govt. bodies and external donors like HEC, provincial governments also provide scholarships to NUST students.",
+    "deadline": "Due date to submit NFAAF is the same as that of online admission application form(s).",
+    "fields": "Need based financial aid is offered to Undergraduate and Masters students"
+   },
+   "unknown": [
+    "language"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "global-ugrad",
+   "title": "Global UGRAD Pakistan (one semester in the US)",
+   "provider": "US Department of State, run in Pakistan by USEFP",
+   "levels": [
+    "fellowship"
+   ],
+   "fields": [
+    "any"
+   ],
+   "country": "US",
+   "region": "americas",
+   "funding": "full",
+   "covered": "Tuition, airfare, living stipend and health insurance for one non-degree semester (about 4 to 5 months) at a US university.",
+   "eligibility": "Pakistani citizens aged 18 to 24, enrolled in a bachelor's programme at a Pakistani university, in their 3rd or 4th semester, who will return to finish the degree. Not for dual US nationals or past J-visa holders.",
+   "pakistan": "named",
+   "language": {
+    "status": "alternative",
+    "note": "No test to apply. Only selected candidates take the TOEFL or Duolingo English Test, arranged by USEFP."
+   },
+   "deadline": {
+    "date": null,
+    "months": [],
+    "note": "The page shows the programme as closed. The next deadline is announced on the USEFP website."
+   },
+   "url": "https://usefp.org/scholarships/global-ugrad.cfm",
+   "apply": [
+    "Watch the USEFP page for the next call.",
+    "Apply online with your transcripts while in your 3rd or 4th semester."
+   ],
+   "evidence": {
+    "covered": "The program covers tuition, airfare, living stipends, health insurance",
+    "eligibility": "who are between 18-24 years old and in their 3rd or 4th semester are eligible",
+    "pakistan": "The Undergraduate Exchange Program is designed to award Pakistani citizens enrolled in a university or college within Pakistan.",
+    "language": "Only selected candidates will be required to take the TOEFL/Duolingo English Test (DET) administered by USEFP.",
+    "deadline": "The application deadline is announced on the USEFP website",
+    "fields": "Students from all academic disciplines are eligible to apply."
+   },
+   "unknown": [],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "humphrey",
+   "title": "Hubert H. Humphrey Fellowship (US, mid-career)",
+   "provider": "US Department of State, run in Pakistan by USEFP",
+   "levels": [
+    "fellowship"
+   ],
+   "fields": [],
+   "country": "US",
+   "region": "americas",
+   "funding": "full",
+   "covered": "Tuition, airfare, textbooks, a living stipend and health insurance for about ten months of non-degree graduate study and professional development in the US.",
+   "eligibility": "Pakistani citizens with 16 years of education and 8 to 18 years of responsible work experience, committed to serving Pakistan, with a re-employment guarantee. Not for teachers or researchers without management experience.",
+   "pakistan": "named",
+   "language": {
+    "status": "required",
+    "note": "A Duolingo English Test score is required; a valid TOEFL iBT or IELTS score can be uploaded instead."
+   },
+   "deadline": {
+    "date": "2026-05-20",
+    "months": [
+     5
+    ],
+    "note": "The last round closed on 20 May 2026."
+   },
+   "url": "https://usefp.org/scholarships/humphrey.cfm",
+   "apply": [
+    "Take the Duolingo English Test (or have a valid TOEFL iBT or IELTS score).",
+    "Apply online on the USEFP page when the next round opens.",
+    "Shortlisted applicants are interviewed in Islamabad."
+   ],
+   "evidence": {
+    "covered": "The grant funds tuition, airfare, textbooks, a living stipend, and health insurance.",
+    "eligibility": "They must be Pakistani citizens with 8-18 years of progressively responsible professional/work experience",
+    "pakistan": "Successful applicants must be committed to serving Pakistan.",
+    "language": "Proof of English proficiency is required for all applicants.",
+    "deadline": "May 20, 2026"
+   },
+   "unknown": [
+    "fields"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "cern-summer",
+   "title": "CERN Summer Student Programme",
+   "provider": "CERN (European Organization for Nuclear Research)",
+   "levels": [
+    "internship"
+   ],
+   "fields": [
+    "stem",
+    "engineering",
+    "it"
+   ],
+   "country": "CH",
+   "region": "europe",
+   "funding": "stipend",
+   "covered": "94 CHF per day subsistence allowance, CERN health insurance, help finding accommodation and, depending on your case, travel to and from Geneva. 8 to 13 weeks on a project.",
+   "eligibility": "Bachelor's or master's students (not PhD) in physics, engineering, computer science or maths with at least 6 semesters done, still enrolled full time, who have not worked at CERN for over 3 months.",
+   "pakistan": "open",
+   "language": {
+    "status": "required",
+    "note": "A good knowledge of English is needed (no named test)."
+   },
+   "deadline": {
+    "date": null,
+    "months": [],
+    "note": null
+   },
+   "url": "https://careers.cern/programmes/summer-studentship/",
+   "apply": [
+    "Open the 2027 Summer Student Programme (Member and Non-Member State) on CERN careers.",
+    "Apply online with your CV in English or French before the deadline shown there."
+   ],
+   "evidence": {
+    "covered": "A 94 CHF per calendar day net subsistence allowance",
+    "eligibility": "have completed at least 6 semesters of full-time university studies in one of these fields",
+    "pakistan": "CERN Summer Student Programme 2027 (Member and Non-Member State)",
+    "language": "You have a good knowledge of English.",
+    "fields": "in Physics, Engineering, Computer Science or Mathematics"
+   },
+   "unknown": [
+    "deadline"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "kaust-vsrp",
+   "title": "KAUST Visiting Student Research Program (VSRP)",
+   "provider": "King Abdullah University of Science and Technology (KAUST)",
+   "levels": [
+    "internship"
+   ],
+   "fields": [
+    "stem"
+   ],
+   "country": "SA",
+   "region": "middle-east",
+   "funding": "full",
+   "covered": "Fully funded research internship: KAUST covers housing, return flights and a monthly stipend, among other benefits listed on the page.",
+   "eligibility": "Bachelor's students in 3rd year or above and master's students in STEM, or recent graduates within a year of finishing. Not for current PhD students or KAUST students and alumni.",
+   "pakistan": "open",
+   "language": {
+    "status": "required",
+    "note": "English proof is needed (for example PTE 64 or Duolingo 110). You can apply without a score and send it if accepted; KAUST may give a Duolingo test token."
+   },
+   "deadline": {
+    "date": null,
+    "months": [],
+    "note": "Applications are open all year round."
+   },
+   "url": "https://admissions.kaust.edu.sa/study/internships",
+   "apply": [
+    "Pick a project on the KAUST VSRP project page.",
+    "Apply online with transcripts in English; add an English score if you have one."
+   ],
+   "evidence": {
+    "covered": "VSRP internship is a fully funded program.",
+    "eligibility": "Undergraduate students in 3rd year or above and master's students.",
+    "pakistan": "KAUST's vibrant and diverse community includes more than 100 nationalities",
+    "language": "Evidence of proficiency in English language.",
+    "deadline": "All year round",
+    "fields": "internships for 3rd and 4th-year bachelor's and master's students in science, technology, engineering, and mathematics (STEM)"
+   },
+   "unknown": [],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "oist-internship",
+   "title": "OIST Research Internship (Japan)",
+   "provider": "Okinawa Institute of Science and Technology (OIST)",
+   "levels": [
+    "internship"
+   ],
+   "fields": [
+    "stem"
+   ],
+   "country": "JP",
+   "region": "asia",
+   "funding": "stipend",
+   "covered": "An allowance of 2,400 yen per working day, one round-trip air ticket, and furnished accommodation, for a 4 to 6 month lab placement.",
+   "eligibility": "Students in the last two years of a bachelor's degree, master's students, or bachelor's or master's graduates, in Japan or overseas. Not for current or graduated PhD students.",
+   "pakistan": "open",
+   "language": {
+    "status": "unknown",
+    "note": "All documents are prepared in English."
+   },
+   "deadline": {
+    "date": "2027-04-15",
+    "months": [
+     4,
+     10
+    ],
+    "note": "Fall 2027 internship: apply by 15 April 2027 (Japan time). Spring rounds close in mid October."
+   },
+   "url": "https://www.oist.jp/admissions/research-internship/apply-research-internship",
+   "apply": [
+    "Choose a lab on OIST's faculty and project list.",
+    "Create an account and upload your documents in English as PDF.",
+    "Get 1 to 3 recommendation letters from professors."
+   ],
+   "evidence": {
+    "covered": "2,400 JPY per working day",
+    "eligibility": "Current or graduated PhD students are not eligible",
+    "pakistan": "in universities, colleges, junior colleges, and vocational schools in Japan or overseas",
+    "deadline": "April 15, 2027, 23:59 (JST UTC+9)",
+    "fields": "a short-term placement of 4-6 months in a laboratory of their choice"
+   },
+   "unknown": [
+    "language"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "gates-cambridge",
+   "title": "Gates Cambridge Scholarship",
+   "provider": "Gates Cambridge Trust, University of Cambridge",
+   "levels": [
+    "ms",
+    "phd"
+   ],
+   "fields": [],
+   "country": "GB",
+   "region": "europe",
+   "funding": "unknown",
+   "covered": null,
+   "eligibility": "Citizens of any country outside the UK applying for a full-time postgraduate course at Cambridge (a part-time PhD pilot also exists).",
+   "pakistan": "open",
+   "language": {
+    "status": "unknown",
+    "note": null
+   },
+   "deadline": {
+    "date": "2026-12-08",
+    "months": [
+     12,
+     1
+    ],
+    "note": "Depends on your course: usually 8 December 2026 or 6 January 2027 (see the Cambridge Course Directory)."
+   },
+   "url": "https://www.gatescambridge.org/apply/eligibility/",
+   "apply": [
+    "Apply to the University of Cambridge for your course and fill the funding section by the Course Funding Deadline.",
+    "Check the Course Directory for your exact deadline."
+   ],
+   "evidence": {
+    "eligibility": "a citizen of any country outside the United Kingdom",
+    "pakistan": "a citizen of any country outside the United Kingdom",
+    "deadline": "usually either Tuesday 8th December 2026 or Wednesday 6th January 2027"
+   },
+   "unknown": [
+    "covered",
+    "language",
+    "fields"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "isdb-msp",
+   "title": "IsDB Merit Scholarship Program for High Technology (PhD)",
+   "provider": "Islamic Development Bank (IsDB)",
+   "levels": [
+    "phd"
+   ],
+   "fields": [
+    "stem"
+   ],
+   "country": "WW",
+   "region": "worldwide",
+   "funding": "unknown",
+   "covered": null,
+   "eligibility": "Academically qualified and financially needy students from IsDB member countries. Applicants already holding another full scholarship for the same costs are generally not eligible.",
+   "pakistan": "unknown",
+   "language": {
+    "status": "unknown",
+    "note": "Proof of language proficiency is among the documents."
+   },
+   "deadline": {
+    "date": null,
+    "months": [],
+    "note": null
+   },
+   "url": "https://www.isdb.org/scholarships/scholarship-programs",
+   "apply": [
+    "Read the programme booklet for 2027 to 2028 on the IsDB site.",
+    "Apply online on the IsDB Scholarship Portal during the application period. Applying is free.",
+    "Apply to only one IsDB programme per cycle."
+   ],
+   "evidence": {
+    "eligibility": "support academically qualified and financially needy students and scholars from IsDB Member Countries",
+    "fields": "to support Ph.D. studies and post-doctoral research in applied sciences and high technology"
+   },
+   "unknown": [
+    "covered",
+    "language",
+    "deadline"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "rhodes-pakistan",
+   "title": "Rhodes Scholarship for Pakistan (Oxford)",
+   "provider": "Rhodes Trust, University of Oxford",
+   "levels": [
+    "ms",
+    "phd"
+   ],
+   "fields": [],
+   "country": "GB",
+   "region": "europe",
+   "funding": "unknown",
+   "covered": null,
+   "eligibility": "Two scholarships each year for Pakistan, for postgraduate study at Oxford. Detailed rules are in the Pakistan information pack on the page.",
+   "pakistan": "named",
+   "language": {
+    "status": "unknown",
+    "note": null
+   },
+   "deadline": {
+    "date": "2026-08-05",
+    "months": [
+     8
+    ],
+    "note": "The last round closed at 23:59 PKT on 5 August 2026."
+   },
+   "url": "https://www.rhodeshouse.ox.ac.uk/scholarships/applications/pakistan/",
+   "apply": [
+    "Read the Pakistan information pack on the Rhodes page.",
+    "Apply online while the form is open (it is not available outside the dates)."
+   ],
+   "evidence": {
+    "eligibility": "There are two Scholarships available each year for Pakistan.",
+    "pakistan": "There are two Scholarships available each year for Pakistan.",
+    "deadline": "Closing date: 23:59 PKT, 5 August 2026"
+   },
+   "unknown": [
+    "covered",
+    "language",
+    "fields"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "schwarzman",
+   "title": "Schwarzman Scholars (master's in China)",
+   "provider": "Schwarzman Scholars, Tsinghua University",
+   "levels": [
+    "ms"
+   ],
+   "fields": [
+    "any"
+   ],
+   "country": "CN",
+   "region": "asia",
+   "funding": "unknown",
+   "covered": null,
+   "eligibility": "Age 18 to 28 on 1 August of the enrolment year, with a bachelor's degree finished by then, in any field.",
+   "pakistan": "open",
+   "language": {
+    "status": "waived",
+    "note": "An English test is needed unless you studied at least two years of your bachelor's in English."
+   },
+   "deadline": {
+    "date": null,
+    "months": [
+     9
+    ],
+    "note": "The global application for the class of 2028 to 2029 is open from April 2027 to September 2027."
+   },
+   "url": "https://www.schwarzmanscholars.org/admissions/",
+   "apply": [
+    "Apply online in English between April and September 2027.",
+    "Upload your CV (2 pages), transcripts and the required documents."
+   ],
+   "evidence": {
+    "eligibility": "Must be 18-28 years of age",
+    "pakistan": "The U.S. and Global application for the class of 2028-2029",
+    "language": "This requirement is waived for applicants who studied at an undergraduate institution where the primary language of instruction was English",
+    "deadline": "will be open from April 2027 to September 2027",
+    "fields": "There are no requirements for a specific field of undergraduate study"
+   },
+   "unknown": [
+    "covered"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "csc-china",
+   "title": "Chinese Government Scholarship (CSC), through HEC",
+   "provider": "China Scholarship Council, through HEC Pakistan",
+   "levels": [
+    "bs",
+    "ms",
+    "phd"
+   ],
+   "fields": [],
+   "country": "CN",
+   "region": "asia",
+   "funding": "full",
+   "covered": null,
+   "eligibility": "Pakistani or AJ&K nationals only (no dual nationals). Age under 25 for bachelor's, under 35 for master's, under 40 for PhD. A USAT (bachelor's) or HAT (master's, PhD) score is needed.",
+   "pakistan": "named",
+   "language": {
+    "status": "unknown",
+    "note": "HEC sets no English test itself: each Chinese university sets its own language rule. A USAT or HAT score is needed."
+   },
+   "deadline": {
+    "date": "2027-01-05",
+    "months": [
+     1
+    ],
+    "note": "The HEC portal deadline for the latest round was 5 January 2027 at 4 pm PKT."
+   },
+   "url": "https://www.hec.gov.pk/english/scholarshipsgrants/lao/CGSP/Pages/default.aspx",
+   "apply": [
+    "Take the HEC USAT (bachelor's) or HAT (master's, PhD) test in time.",
+    "Apply on the HEC scholarship portal and press submit (saved forms are not considered).",
+    "Also apply on the CSC portal with agency number 5861 (HEC/Pakistan).",
+    "Bachelor's applicants also need a CSCA score report."
+   ],
+   "evidence": {
+    "eligibility": "Applicants must be Pakistani/AJ&K national. Dual nationality holders are not eligible to apply.",
+    "language": "Meet the admission requirements of the applied universities in terms of academic eligibility, language proficiency and other relevant criteria.",
+    "deadline": "HEC SCHOLARSHIP PORTAL DEADLINE: TUESDAY, 05 JANUARY 2027",
+    "apply": "Agency Number: 5861 (HEC/Pakistan)"
+   },
+   "unknown": [
+    "covered",
+    "language",
+    "fields"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "cas-anso",
+   "title": "CAS-ANSO Scholarship (USTC and UCAS)",
+   "provider": "Chinese Academy of Sciences and ANSO",
+   "levels": [
+    "ms",
+    "phd"
+   ],
+   "fields": [],
+   "country": "CN",
+   "region": "asia",
+   "funding": "full",
+   "covered": "Monthly stipend of 6,000 or 7,000 CNY for PhD (up to 48 months) or 3,000 CNY for master's (up to 36 months), plus a travel allowance and a one-time visa allowance.",
+   "eligibility": "Non-Chinese citizens who meet USTC or UCAS admission rules. Master's applicants born on or after 1 January 1997, PhD applicants on or after 1 January 1992.",
+   "pakistan": "unknown",
+   "language": {
+    "status": "unknown",
+    "note": "The page asks for proficiency in English or Chinese and names no test."
+   },
+   "deadline": {
+    "date": "2027-02-28",
+    "months": [
+     2
+    ],
+    "note": "Deadline for applicants and referees: 28 February 2027 (Beijing time)."
+   },
+   "url": "http://www.anso.org.cn/programmes/talent/scholarship/",
+   "apply": [
+    "Choose a programme at USTC or UCAS.",
+    "File the application in the USTC or UCAS admission system.",
+    "Ask your referees to submit before the same deadline."
+   ],
+   "evidence": {
+    "eligibility": "Eligible applicants should NOT hold Chinese citizenship;",
+    "language": "Eligible applicants should be proficient in English or Chinese;",
+    "deadline": "Deadline for Applicants and Referees: 28th February 2027 (Beijing Time)",
+    "apply": "File and submit your application in the USTC/UCAS admission system as requested before the deadline.",
+    "covered": "6,000 or 7,000 CNY/month (depending on whether the awardee has passed the qualification test arranged by the University), up to 48 months"
+   },
+   "unknown": [
+    "language",
+    "fields"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "shanghai-sgs",
+   "title": "Shanghai Government Scholarship (SGS)",
+   "provider": "Shanghai Municipal Education Commission",
+   "levels": [
+    "bs",
+    "ms",
+    "phd"
+   ],
+   "fields": [],
+   "country": "CN",
+   "region": "asia",
+   "funding": "varies",
+   "covered": "Type A (full): tuition, accommodation, living expenses and medical insurance. Type B (partial): tuition and medical insurance.",
+   "eligibility": "Non-Chinese citizens in good health. Age limits: 25 for bachelor's, 35 for master's, 40 for PhD.",
+   "pakistan": "unknown",
+   "language": {
+    "status": "alternative",
+    "note": "The guide asks for Chinese level HSK 4 plus the language rules of the chosen university and programme."
+   },
+   "deadline": {
+    "date": null,
+    "months": [
+     2,
+     3,
+     4
+    ],
+    "note": "Application period is generally February to April; each university sets its own dates."
+   },
+   "url": "https://edu.sh.gov.cn/study_en_scholarships/20240904/5d8add31c7ce44a4b1e0d5bdfafe1495.html",
+   "apply": [
+    "Find a university and programme on study-shanghai.cn.",
+    "Apply for the scholarship through that university's application.",
+    "Check the university's own page for dates and documents."
+   ],
+   "evidence": {
+    "eligibility": "for master’s programs, applicant should have a bachelor degree or above and be no more than 35 years old",
+    "language": "Generally, applicant should achieve Chinese level of HSK4 and meet the language requirements of the applied university and program.",
+    "deadline": "Application period is generally from February to April.",
+    "apply": "Applicant can apply for the scholarship on the website.",
+    "covered": "Type A (Full scholarship): covers tuition, expenses for accommodation and living, and medical insurance during the corresponding study period."
+   },
+   "unknown": [
+    "fields"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "nuaa",
+   "title": "NUAA Scholarships (Nanjing University of Aeronautics and Astronautics)",
+   "provider": "Nanjing University of Aeronautics and Astronautics",
+   "levels": [
+    "ms",
+    "phd"
+   ],
+   "fields": [],
+   "country": "CN",
+   "region": "asia",
+   "funding": "varies",
+   "covered": "Depends on the scheme: the Chinese Government Scholarship Type A pays full tuition and accommodation plus a monthly stipend, NUAA Fly-high first prize pays full tuition, the Nanjing Municipal Scholarship is a one-time payment.",
+   "eligibility": "Non-Chinese citizens in good health with no criminal record. Master's under 35, PhD under 40.",
+   "pakistan": "unknown",
+   "language": {
+    "status": "required",
+    "note": "IELTS 6.0, TOEFL 70 or an equivalent English proficiency letter."
+   },
+   "deadline": {
+    "date": null,
+    "months": [
+     3,
+     4,
+     5,
+     6
+    ],
+    "note": "CSC rounds are generally around March and May; the final application deadline is 15 June."
+   },
+   "url": "https://cie.nuaa.edu.cn/2025/1121/c16500a388279/page.htm",
+   "apply": [
+    "Pick an English-taught master's or PhD programme at NUAA.",
+    "Apply in the NUAA application system and choose the scholarship.",
+    "Upload passport, notarized degrees, medical record, police certificate and English certificate."
+   ],
+   "evidence": {
+    "eligibility": "Master under age of 35 years old；Phd under age of 40 years old",
+    "language": "IELTS (6.0 or above), TOEFL (70 or above) or equivalent English proficiency letter",
+    "deadline": "FINAL APPLICATIONDEADLINE：JUNE 15",
+    "apply": "Scanned copy of passport front page",
+    "covered": "Chinese Government Scholarship (Type A)"
+   },
+   "unknown": [
+    "fields"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "xiamen",
+   "title": "Xiamen University Scholarships for New International Students",
+   "provider": "Xiamen University",
+   "levels": [
+    "bs",
+    "ms",
+    "phd"
+   ],
+   "fields": [],
+   "country": "CN",
+   "region": "asia",
+   "funding": "varies",
+   "covered": "Full or partial tuition exemption; some prizes add a living allowance of RMB 2,500, 3,000 or 3,500 a month.",
+   "eligibility": "Age limits on 1 September: under 25 for bachelor's, under 40 for master's, under 45 for PhD. Scholarships are reviewed every year.",
+   "pakistan": "unknown",
+   "language": {
+    "status": "unknown",
+    "note": null
+   },
+   "deadline": {
+    "date": "2027-04-30",
+    "months": [
+     12,
+     1,
+     2,
+     3,
+     4
+    ],
+    "note": "Application period for the latest call: 1 December 2026 to 30 April 2027."
+   },
+   "url": "https://admissions.xmu.edu.cn/info/1061/3880.htm",
+   "apply": [
+    "Apply online at application.xmu.edu.cn.",
+    "Upload the signed Application Form for Xiamen University Scholarships.",
+    "Check the English-medium master's and doctoral programme lists first."
+   ],
+   "evidence": {
+    "eligibility": "(2) Master's programs: hold a bachelor's degree or above and be under the age of 40;",
+    "deadline": "VI. Application Period: Dec. 1, 2026 to April 30, 2027.",
+    "apply": "Applicants shall complete online application at http://application.xmu.edu.cn and upload the scan copy of Application Form for Xiamen University Scholarships.",
+    "covered": "Recipients will be awarded full or partial tuition exemption."
+   },
+   "unknown": [
+    "language",
+    "fields"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "gks-graduate",
+   "title": "Global Korea Scholarship (GKS) for Graduate Degrees",
+   "provider": "NIIED, Government of Korea",
+   "levels": [
+    "ms",
+    "phd"
+   ],
+   "fields": [],
+   "country": "KR",
+   "region": "asia",
+   "funding": "full",
+   "covered": "Entry airfare, settlement allowance, monthly allowance, tuition and a Korean language course.",
+   "eligibility": "Under 40 years of age (GKS alumni under 45). Pakistan has seats in the quota table. Dual Korean citizens are not eligible.",
+   "pakistan": "named",
+   "language": {
+    "status": "waived",
+    "note": "English and Korean test certificates are optional for GKS, but some universities or departments ask for a minimum level. A high TOEFL or IELTS score earns extra points."
+   },
+   "deadline": {
+    "date": null,
+    "months": [
+     2
+    ],
+    "note": "Embassy track online application ran 12 to 25 February in the 2026 round."
+   },
+   "url": "https://www.studyinkorea.go.kr/",
+   "apply": [
+    "Choose the embassy track or the university track.",
+    "Pick up to the allowed universities from the official University Information file.",
+    "Apply online on the Study in Korea website (no paper)."
+   ],
+   "evidence": {
+    "eligibility": "Must be under 40 years of age (born after September 1, 1986)",
+    "language": "are optional, and applicants may apply for GKS without them.",
+    "deadline": "Embassy track: 11am, Thu, February 12 ~ 6pm, Wed, February 25",
+    "pakistan": "Pakistan 8",
+    "covered": "entry airfare, settlement allowance, monthly allowance, tuition, etc."
+   },
+   "unknown": [
+    "fields"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "mext",
+   "title": "MEXT Japanese Government (Monbukagakusho) Scholarship",
+   "provider": "Ministry of Education (MEXT), Japan",
+   "levels": [
+    "bs",
+    "ms",
+    "phd"
+   ],
+   "fields": [],
+   "country": "JP",
+   "region": "asia",
+   "funding": "full",
+   "covered": "Research students get JPY 143,000 to 145,000 a month, tuition and round-trip airfare.",
+   "eligibility": "Research students (master's or doctoral) must be under 35; undergraduates under 25 with 12 years of school.",
+   "pakistan": "unknown",
+   "language": {
+    "status": "alternative",
+    "note": "No IELTS: embassy applicants sit Japanese and English exams set by the embassy."
+   },
+   "deadline": {
+    "date": null,
+    "months": [],
+    "note": null
+   },
+   "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+   "apply": [
+    "Choose embassy recommendation or university recommendation.",
+    "Ask the Japanese embassy in Pakistan when its call opens.",
+    "Sit the embassy exams and interview."
+   ],
+   "evidence": {
+    "eligibility": "You must be under 35 years of age and be eligible for admission to a master's program or a doctoral program",
+    "language": "Examinations Required for Embassy Recommendation Research students Japanese and English",
+    "apply": "There are two ways to apply for a Japanese Government Scholarship",
+    "covered": "Round-trip travel expenses (airfare) provided"
+   },
+   "unknown": [
+    "deadline",
+    "fields"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "mtcp",
+   "title": "Malaysian Technical Cooperation Programme (MTCP)",
+   "provider": "Ministry of Foreign Affairs, Malaysia",
+   "levels": [
+    "short"
+   ],
+   "fields": [],
+   "country": "MY",
+   "region": "asia",
+   "funding": "full",
+   "covered": null,
+   "eligibility": "Short training courses for government officials from 144 MTCP recipient countries. One in-person course per lifetime.",
+   "pakistan": "unknown",
+   "language": {
+    "status": "unknown",
+    "note": null
+   },
+   "deadline": {
+    "date": null,
+    "months": [],
+    "note": "Applications usually open at the start of the year and close one month before each course starts."
+   },
+   "url": "https://mtcp.kln.gov.my/",
+   "apply": [
+    "Check the list of eligible countries and the course list.",
+    "Fill in every section of the form, including a self-introduction video link.",
+    "Print the final form and do the required medical check-up."
+   ],
+   "evidence": {
+    "eligibility": "MTCP courses are applicable to government officials from 144 MTCP recipient countries.",
+    "deadline": "The application will usually be opened at the beginning of the year and the deadline is one (1) month prior to the commencement of the course.",
+    "apply": "All sections of the form must be duly completed, including the submission of a self-introduction video link."
+   },
+   "unknown": [
+    "covered",
+    "language",
+    "fields"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "mis-malaysia",
+   "title": "Malaysia International Scholarship (MIS)",
+   "provider": "Ministry of Higher Education, Malaysia",
+   "levels": [
+    "ms",
+    "phd"
+   ],
+   "fields": [],
+   "country": "MY",
+   "region": "asia",
+   "funding": "full",
+   "covered": "Tuition fees for the whole sponsorship period and a living allowance of RM 1,500 a month.",
+   "eligibility": "Citizens of the MIS recipient countries; the list includes Commonwealth countries. CGPA 3.00 or above.",
+   "pakistan": "named",
+   "language": {
+    "status": "waived",
+    "note": "IELTS 6.0, TOEFL PBT 550, or a previous degree taught in English (with an official letter from the university)."
+   },
+   "deadline": {
+    "date": null,
+    "months": [],
+    "note": "The 2026/2027 round is closed; check the portal for the next call."
+   },
+   "url": "https://biasiswa.mohe.gov.my/INTER/",
+   "apply": [
+    "Get admission or an offer from a listed Malaysian university.",
+    "Prepare the IELTS or TOEFL result, or an English-medium letter.",
+    "Apply on the MIS portal (biasiswa.mohe.gov.my/INTER)."
+   ],
+   "evidence": {
+    "eligibility": "are citizens from the recipient countries* of MIS 2026;",
+    "language": "Has obtained previous degree(s) with English used as the medium of instructions",
+    "deadline": "The application for the 2026/2027 academic year is now closed.",
+    "covered": "Monthly living allowance of RM 1,500.00 per month"
+   },
+   "unknown": [
+    "fields"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "turkiye-burslari",
+   "title": "Türkiye Burslari (Türkiye Scholarships)",
+   "provider": "Government of Türkiye (YTB)",
+   "levels": [
+    "bs",
+    "ms",
+    "phd"
+   ],
+   "fields": [],
+   "country": "TR",
+   "region": "europe",
+   "funding": "full",
+   "covered": "Monthly stipend (undergraduate 6,500 TL, master's 9,500 TL, PhD 13,000 TL), tuition, accommodation, health insurance, a one-year Turkish course and a flight ticket.",
+   "eligibility": null,
+   "pakistan": "unknown",
+   "language": {
+    "status": "alternative",
+    "note": "A test such as TOEFL is asked only if the chosen university or programme requires it. Everyone without Turkish C1 takes a one-year Turkish course."
+   },
+   "deadline": {
+    "date": null,
+    "months": [
+     1,
+     2
+    ],
+    "note": "Applications every year between 10 January and 20 February on the TBBS system."
+   },
+   "url": "https://www.turkiyeburslari.gov.tr/",
+   "apply": [
+    "Create an account on the Türkiye Scholarships Application System (TBBS).",
+    "Choose up to the allowed programmes and universities.",
+    "Upload documents and a language result only if your programme asks for one."
+   ],
+   "evidence": {
+    "language": "International language test results such as TOEFL, DELF if required by the chosen university or program",
+    "deadline": "are received between 10 January and 20 February",
+    "covered": "Monthly Stipend Undergraduate : 6.500 TL, Master’s: 9.500 TL, PhD: 13.000 TL"
+   },
+   "unknown": [
+    "eligibility",
+    "fields"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "bilkent",
+   "title": "Bilkent University graduate funding",
+   "provider": "Bilkent University",
+   "levels": [
+    "ms",
+    "phd"
+   ],
+   "fields": [],
+   "country": "TR",
+   "region": "europe",
+   "funding": "varies",
+   "covered": "A tuition waiver, or a tuition waiver plus a monthly stipend; about 90 percent of graduate students get support.",
+   "eligibility": "Based on academic record and scholarly promise, without regard to national origin.",
+   "pakistan": "unknown",
+   "language": {
+    "status": "required",
+    "note": "Fluency in English; each graduate programme lists the tests it accepts."
+   },
+   "deadline": {
+    "date": null,
+    "months": [],
+    "note": null
+   },
+   "url": "https://w3.bilkent.edu.tr/bilkent/application-for-admission/",
+   "apply": [
+    "Pick a graduate programme and read its page.",
+    "Apply for admission; funding is decided with admission.",
+    "Send the English test the programme accepts."
+   ],
+   "evidence": {
+    "eligibility": "Both admission and financial assistance are based on academic accomplishment and scholarly promise",
+    "language": "Fluency in written and oral English. Please see the web pages of each graduate program for the list of accepted tests.",
+    "covered": "Financial assistance is provided in the form of a tuition waiver or a tuition waiver plus a monthly stipend."
+   },
+   "unknown": [
+    "deadline",
+    "fields"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "erasmus-mundus",
+   "title": "Erasmus Mundus Joint Masters",
+   "provider": "European Union (EACEA)",
+   "levels": [
+    "ms"
+   ],
+   "fields": [],
+   "country": "EU",
+   "region": "europe",
+   "funding": "full",
+   "covered": "Full scholarships for the best-ranked students cover participation costs and contribute to travel, visa and living costs.",
+   "eligibility": "Students from all over the world; a bachelor's degree or equivalent learning is needed.",
+   "pakistan": "unknown",
+   "language": {
+    "status": "unknown",
+    "note": null
+   },
+   "deadline": {
+    "date": null,
+    "months": [
+     10,
+     11,
+     12,
+     1
+    ],
+    "note": "In most cases apply between October and January for courses starting the next academic year."
+   },
+   "url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters",
+   "apply": [
+    "Search the Erasmus Mundus catalogue for a programme.",
+    "Apply directly to the institution running that programme.",
+    "Ask for the scholarship in the same application."
+   ],
+   "evidence": {
+    "eligibility": "Students from all over the world are welcome.",
+    "deadline": "In most cases, you should submit your application between October and January for courses starting the following academic year.",
+    "apply": "Students apply directly to the institution running their chosen programme.",
+    "covered": "Scholarships cover your participation costs and contribute to travel visa a living allowance"
+   },
+   "unknown": [
+    "language",
+    "fields"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "daad-masters",
+   "title": "DAAD Study Scholarships: Master Studies for All Academic Disciplines",
+   "provider": "DAAD (German Academic Exchange Service)",
+   "levels": [
+    "ms"
+   ],
+   "fields": [],
+   "country": "DE",
+   "region": "europe",
+   "funding": "partial",
+   "covered": "992 euros a month, insurance, travel allowance, an annual study allowance and rent subsidy. DAAD does not pay tuition fees.",
+   "eligibility": "A first degree finished by the start of funding and not older than 6 years at the deadline. Country eligibility is set per country in the DAAD database.",
+   "pakistan": "unknown",
+   "language": {
+    "status": "required",
+    "note": "Proof of the language of instruction: for English programmes IELTS, TOEFL iBT, PTE, Duolingo and others are accepted."
+   },
+   "deadline": {
+    "date": null,
+    "months": [],
+    "note": "Applications open on 1 June until the deadline set for your country."
+   },
+   "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=50026200",
+   "apply": [
+    "Pick a master's programme in Germany and apply for admission yourself.",
+    "Apply in the DAAD portal between 1 June and your country's deadline.",
+    "Upload CV, motivation letter, language proof and a recommendation."
+   ],
+   "evidence": {
+    "eligibility": "As a rule, your most recent university degree should not date back more than 6 years at the time of the application deadline.",
+    "language": "If the language of instruction is English, the following certificates can be submitted, for example: Cambridge English, Cambridge Business, IELTS",
+    "deadline": "Applications for this scholarship programme are possible between 1 June and the stated application deadline.",
+    "apply": "Click on 'Application portal' at the bottom of the page to go to the DAAD portal.",
+    "covered": "Scholarship payments of 992 euros a month"
+   },
+   "unknown": [
+    "fields"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "chevening",
+   "title": "Chevening Scholarships",
+   "provider": "UK Government (FCDO)",
+   "levels": [
+    "ms"
+   ],
+   "fields": [],
+   "country": "GB",
+   "region": "europe",
+   "funding": "full",
+   "covered": null,
+   "eligibility": "Emerging leaders for a one-year master's in the UK; Pakistan has its own Chevening country page. No upper age limit.",
+   "pakistan": "named",
+   "language": {
+    "status": "unknown",
+    "note": null
+   },
+   "deadline": {
+    "date": null,
+    "months": [],
+    "note": "Applications for 2027-2028 are closed; watch the Pakistan page for the next round."
+   },
+   "url": "https://www.chevening.org/scholarships/",
+   "apply": [
+    "Read the eligibility and work experience rules.",
+    "Choose eligible one-year taught master's courses in the UK.",
+    "Apply in the online system and keep your access code."
+   ],
+   "evidence": {
+    "eligibility": "Pakistan (Chevening Scholarship) | Chevening",
+    "deadline": "Applications for 2027-2028 Chevening Scholarships are now closed.",
+    "apply": "Look for eligible one-year taught master's courses in the UK."
+   },
+   "unknown": [
+    "covered",
+    "language",
+    "fields"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "fulbright-pk",
+   "title": "Fulbright Degree Program (USEFP Pakistan)",
+   "provider": "USEFP and the US Government",
+   "levels": [
+    "ms",
+    "phd"
+   ],
+   "fields": [],
+   "country": "US",
+   "region": "americas",
+   "funding": "full",
+   "covered": "Tuition, textbooks, airfare, a living stipend, health insurance, visa fees, a computer and a settling-in allowance.",
+   "eligibility": "Pakistani citizens living in Pakistan: 16 years of education for master's, 18 for PhD. All fields except clinical medicine.",
+   "pakistan": "named",
+   "language": {
+    "status": "required",
+    "note": "GRE General is required at application; selected candidates must then take TOEFL."
+   },
+   "deadline": {
+    "date": null,
+    "months": [
+     4
+    ],
+    "note": "The last round closed on 1 April 2026."
+   },
+   "url": "https://usefp.org/scholarships/fulbright-degree.cfm",
+   "apply": [
+    "Take the GRE General before the deadline.",
+    "Apply online on the USEFP site with all documents uploaded.",
+    "Do not pay any agent; applying is free."
+   ],
+   "evidence": {
+    "eligibility": "Pakistani citizens with strong academic histories, residing (throughout the process) in Pakistan and committed to returning and serving Pakistan are welcome to apply.",
+    "language": "only the selected candidates will be required to take the Test of English as a Foreign Language (TOEFL).",
+    "deadline": "Applications must be submitted online by April 1, 2026.",
+    "apply": "No, you only need to apply online with all your required documents uploaded.",
+    "covered": "The grant funds tuition, textbooks, airfare, a living stipend, health insurance, visa fees, a computer and settling-in allowance."
+   },
+   "unknown": [
+    "fields"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "commonwealth-masters",
+   "title": "Commonwealth Master's Scholarships (UK)",
+   "provider": "Commonwealth Scholarship Commission in the UK",
+   "levels": [
+    "ms"
+   ],
+   "fields": [],
+   "country": "GB",
+   "region": "europe",
+   "funding": "full",
+   "covered": "Airfare, full tuition fees and a stipend of £1,712 a month (£2,000 in London).",
+   "eligibility": "Citizens of eligible low and middle income Commonwealth countries; Pakistan is on the list. Applied through a national nominating agency. No age limit.",
+   "pakistan": "named",
+   "language": {
+    "status": "waived",
+    "note": "The CSC does not require an IELTS test."
+   },
+   "deadline": {
+    "date": null,
+    "months": [
+     10,
+     12
+    ],
+    "note": "CSC closing date was 20 October; nominating agencies set their own earlier dates and nominate by December."
+   },
+   "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+   "apply": [
+    "Apply for admission to UK universities first.",
+    "Apply through your national nominating agency.",
+    "Complete the CSC online application with references before the closing date."
+   ],
+   "evidence": {
+    "eligibility": "Commonwealth Master’s Scholarships are for candidates from eligible low and middle income Commonwealth countries",
+    "language": "The CSC does not require any candidates to take an IELTS (English language) test.",
+    "deadline": "The closing date for applications was 16:00 BST on Tuesday 20 October.",
+    "apply": "this is the main route of application.",
+    "pakistan": "Nigeria Pakistan Papua New Guinea",
+    "covered": "Stipend (living allowance) at the rate of £1,712 per month"
+   },
+   "unknown": [
+    "fields"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "commonwealth-phd",
+   "title": "Commonwealth PhD Scholarships (UK)",
+   "provider": "Commonwealth Scholarship Commission in the UK",
+   "levels": [
+    "phd"
+   ],
+   "fields": [],
+   "country": "GB",
+   "region": "europe",
+   "funding": "full",
+   "covered": "Airfare, full tuition fees, a stipend of £1,712 a month (£2,000 in London) and fieldwork support.",
+   "eligibility": "Citizens of eligible Commonwealth countries; Pakistan is on the list. Applied through a national nominating agency.",
+   "pakistan": "named",
+   "language": {
+    "status": "waived",
+    "note": "The CSC does not require an IELTS test."
+   },
+   "deadline": {
+    "date": null,
+    "months": [
+     10,
+     12
+    ],
+    "note": "CSC closing date was 20 October; nominating agencies set their own dates and nominate in December."
+   },
+   "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-phd-scholarships/",
+   "apply": [
+    "Contact a UK supervisor and apply for admission.",
+    "Apply through your national nominating agency.",
+    "Complete the CSC online application before the closing date."
+   ],
+   "evidence": {
+    "eligibility": "Nigeria Pakistan Rwanda",
+    "language": "The CSC does not require any applicants to take an IELTS (English language) test.",
+    "deadline": "The closing date for applications was 16:00 BST on Tuesday 20 October.",
+    "covered": "Approved tuition fees: full fees are covered by agreement between the CSC and the UK university"
+   },
+   "unknown": [
+    "fields"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "stipendium-hungaricum",
+   "title": "Stipendium Hungaricum (Hungary)",
+   "provider": "Tempus Public Foundation, Hungary",
+   "levels": [
+    "bs",
+    "ms",
+    "phd"
+   ],
+   "fields": [],
+   "country": "HU",
+   "region": "europe",
+   "funding": "full",
+   "covered": "All tuition fees are covered and accommodation costs are supported.",
+   "eligibility": null,
+   "pakistan": "unknown",
+   "language": {
+    "status": "unknown",
+    "note": null
+   },
+   "deadline": {
+    "date": null,
+    "months": [],
+    "note": null
+   },
+   "url": "https://stipendiumhungaricum.hu/",
+   "apply": [
+    "Read the call for applications for your level.",
+    "Choose programmes in the study programme database.",
+    "Apply through the online system; a free Hungarian language course is compulsory."
+   ],
+   "evidence": {
+    "apply": "See the call for applications for further information.",
+    "covered": "all your tuition fees will be covered, and your accommodation costs will be supported as well."
+   },
+   "unknown": [
+    "eligibility",
+    "language",
+    "deadline",
+    "fields"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "kaust",
+   "title": "KAUST Fellowship",
+   "provider": "King Abdullah University of Science and Technology",
+   "levels": [
+    "ms",
+    "phd"
+   ],
+   "fields": [],
+   "country": "SA",
+   "region": "middle-east",
+   "funding": "full",
+   "covered": "Full tuition and bench fees, a stipend (USD 20,000 a year for MS, USD 25,000 to 30,000 for PhD), housing and health insurance.",
+   "eligibility": "Some students with external sponsorship may not be eligible.",
+   "pakistan": "unknown",
+   "language": {
+    "status": "unknown",
+    "note": null
+   },
+   "deadline": {
+    "date": null,
+    "months": [],
+    "note": null
+   },
+   "url": "https://admissions.kaust.edu.sa/fees-funding",
+   "apply": [
+    "Apply for admission to a KAUST MS or PhD programme.",
+    "Admitted students are considered for the fellowship.",
+    "Read the fees and funding page for current amounts."
+   ],
+   "evidence": {
+    "eligibility": "Some students with external sponsorship or funding may not be eligible for the KAUST Fellowship.",
+    "covered": "Full tuition and bench fee coverage (worth up to USD $35,000 per year)"
+   },
+   "unknown": [
+    "language",
+    "deadline",
+    "fields"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "kfupm",
+   "title": "KFUPM Scholarship for International Students",
+   "provider": "King Fahd University of Petroleum and Minerals",
+   "levels": [
+    "bs",
+    "ms",
+    "phd"
+   ],
+   "fields": [],
+   "country": "SA",
+   "region": "middle-east",
+   "funding": "full",
+   "covered": "Tuition waived, monthly stipend, free furnished housing, air tickets and medical care.",
+   "eligibility": "International students living outside Saudi Arabia get a full scholarship.",
+   "pakistan": "unknown",
+   "language": {
+    "status": "unknown",
+    "note": "All courses are taught in English."
+   },
+   "deadline": {
+    "date": null,
+    "months": [],
+    "note": null
+   },
+   "url": "https://kfupm.edu.sa/study/international-students/fees-and-scholarships",
+   "apply": [
+    "Pick a programme at KFUPM.",
+    "Apply through the KFUPM admissions office.",
+    "Check the English and GPA rules of your programme."
+   ],
+   "evidence": {
+    "eligibility": "You will receive a full scholarship to attend KFUPM.",
+    "covered": "As an international student living outside Saudi Arabia, your tuition fees are waived."
+   },
+   "unknown": [
+    "language",
+    "deadline",
+    "fields"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "brunei",
+   "title": "Brunei Darussalam Government Scholarship",
+   "provider": "Ministry of Foreign Affairs, Brunei",
+   "levels": [
+    "bs",
+    "ms"
+   ],
+   "fields": [],
+   "country": "BN",
+   "region": "asia",
+   "funding": "full",
+   "covered": "Tuition and fees, BND 500 a month personal allowance, BND 150 a month meals, BND 600 a year for books, accommodation and insurance.",
+   "eligibility": "Up to age 25 for undergraduate and diploma, 35 for master's, on 1 July of the starting year. Not for those who studied in Brunei before.",
+   "pakistan": "unknown",
+   "language": {
+    "status": "required",
+    "note": "O Level English credit 6, IGCSE English grade C, IELTS 6.0 or TOEFL 550."
+   },
+   "deadline": {
+    "date": null,
+    "months": [
+     2
+    ],
+    "note": "The last round closed on 15 February 2026."
+   },
+   "url": "https://www.mfa.gov.bn/Pages/online-bdgs.aspx",
+   "apply": [
+    "Fill in the online BDGS application form on the MFA site.",
+    "Also apply online to UBD or UTB if you choose them.",
+    "Send certified English translations of documents."
+   ],
+   "evidence": {
+    "eligibility": "Not exceed the age of 25, for Undergraduate and Diploma programmes, and the age of 35, for Postgraduate Master's Degree programmes",
+    "language": "or an IELTS score of 6.0 or a TOEFL minimum score of 550.",
+    "deadline": "The closing date for application of the Scholarship is 15 February 2026.",
+    "apply": "To apply, please fill in the online Application Form at the following link",
+    "covered": "a monthly personal allowance of BND$500.00;"
+   },
+   "unknown": [
+    "fields"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "swiss-excellence",
+   "title": "Swiss Government Excellence Scholarships",
+   "provider": "Swiss Confederation (SERI / FCS)",
+   "levels": [
+    "phd"
+   ],
+   "fields": [],
+   "country": "CH",
+   "region": "europe",
+   "funding": "full",
+   "covered": "Research scholarships: CHF 2,450 a month (maximum age 35).",
+   "eligibility": "Open to over 180 countries; the country list and deadlines are published each August.",
+   "pakistan": "unknown",
+   "language": {
+    "status": "unknown",
+    "note": null
+   },
+   "deadline": {
+    "date": null,
+    "months": [],
+    "note": "Deadlines by country of origin are published on the page each August."
+   },
+   "url": "https://www.sbfi.admin.ch/sbfi/en/home/education/scholarships-and-grants/swiss-government-excellence-scholarships.html",
+   "apply": [
+    "Check the country page for your country when it is published in August.",
+    "Find a Swiss professor to host your research.",
+    "Apply through the channel named for your country."
+   ],
+   "evidence": {
+    "eligibility": "Each year the Swiss Confederation awards Government Excellence Scholarships to encourage international exchange and research cooperation between Switzerland and over 180 other countries.",
+    "deadline": "Information on application deadlines and scholarship available by country of origin will be published here in August 2026.",
+    "covered": "max. age: 35 / funding: CHF 2450"
+   },
+   "unknown": [
+    "language",
+    "fields"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "eiffel",
+   "title": "Eiffel Excellence Scholarship (France)",
+   "provider": "Campus France, French Government",
+   "levels": [
+    "ms",
+    "phd"
+   ],
+   "fields": [],
+   "country": "FR",
+   "region": "europe",
+   "funding": "full",
+   "covered": null,
+   "eligibility": "Master's applicants up to 29 years old, PhD applicants up to 35. French institutions apply on behalf of students.",
+   "pakistan": "unknown",
+   "language": {
+    "status": "unknown",
+    "note": null
+   },
+   "deadline": {
+    "date": "2027-01-06",
+    "months": [
+     1
+    ],
+    "note": "Deadline for applications to reach Campus France: 6 January 2027."
+   },
+   "url": "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence",
+   "apply": [
+    "Apply for admission to a French institution.",
+    "Ask the institution to nominate you for Eiffel.",
+    "The institution sends the application to Campus France."
+   ],
+   "evidence": {
+    "eligibility": "encourages applicants from foreign countries up to 29 years old at master’s level",
+    "deadline": "Deadline for the reception of applications by Campus France: January 6, 2027 included."
+   },
+   "unknown": [
+    "covered",
+    "language",
+    "fields"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "oist",
+   "title": "OIST PhD Program (Okinawa, Japan)",
+   "provider": "Okinawa Institute of Science and Technology",
+   "levels": [
+    "phd"
+   ],
+   "fields": [],
+   "country": "JP",
+   "region": "asia",
+   "funding": "full",
+   "covered": "A fully funded 5-year PhD with financial packages and on-campus housing.",
+   "eligibility": null,
+   "pakistan": "unknown",
+   "language": {
+    "status": "unknown",
+    "note": null
+   },
+   "deadline": {
+    "date": null,
+    "months": [
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "note": "PhD application period: 31 July to 15 November 2026."
+   },
+   "url": "https://admissions.oist.jp/",
+   "apply": [
+    "Read the application process and eligibility page.",
+    "Apply online during the application period.",
+    "Consider the 4 to 6 month research internship first."
+   ],
+   "evidence": {
+    "deadline": "Application Period: July 31, 2026 - November 15, 2026",
+    "covered": "A fully-funded 5-year program that begins with lab rotations"
+   },
+   "unknown": [
+    "eligibility",
+    "language",
+    "fields"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  },
+  {
+   "id": "us-pak-corridor",
+   "title": "US-Pakistan Knowledge Corridor PhD Scholarship (HEC)",
+   "provider": "HEC Pakistan with US universities",
+   "levels": [
+    "phd"
+   ],
+   "fields": [],
+   "country": "US",
+   "region": "americas",
+   "funding": "varies",
+   "covered": "Category I (top 50 QS US universities): full tuition, USD 19,200 a year stipend and health insurance. Category II (51 to 100): tuition up to USD 12,000 a year plus the same stipend.",
+   "eligibility": "Pakistani or AJK nationals with a 4-year bachelor's (16 years). Age 35, or 40 for government employees and public faculty. No other scholarship, no PhD already.",
+   "pakistan": "named",
+   "language": {
+    "status": "waived",
+    "note": "TOEFL or IELTS are not requirements of the scholarship (the US university may still ask). A GRE of 300 or HAT of 60 percent is needed."
+   },
+   "deadline": {
+    "date": null,
+    "months": [],
+    "note": null
+   },
+   "url": "https://www.hec.gov.pk/english/scholarshipsgrants/US-Pakcorridor/Pages/default.aspx",
+   "apply": [
+    "Get admission to a top 100 QS-ranked US university.",
+    "Take the GRE (300+) or HAT (60%+).",
+    "Apply online on the HEC portal and commit to serve in Pakistan."
+   ],
+   "evidence": {
+    "eligibility": "Pakistani/AJK nationals",
+    "language": "a prospective applicant can apply to USPKC (HEC) without either of these scores",
+    "apply": "All applicants will be required to show commitment to serve in Pakistan after completion of studies",
+    "covered": "Annual Stipend USD 19,200/-"
+   },
+   "unknown": [
+    "deadline",
+    "fields"
+   ],
+   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "status": "ok",
+   "review": []
+  }
+ ]
+}

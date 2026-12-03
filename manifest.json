@@ -1,0 +1,11 @@
+{
+ "format": "ENB1-manifest",
+ "latest": {
+  "version": "20261203T1230Z",
+  "generated": "2026-12-03",
+  "file": "packs/noticeboard-20261203T1230Z.json",
+  "bytes": 81135,
+  "sha256": "7aec8b3ee56d8703d1ccc1801071cd7f0d225c18c330ce13c4795f75d5db0266",
+  "count": 49
+ }
+}
