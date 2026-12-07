@@ -1,3 +1,11 @@
-# Noticeboard check 2026-12-03 (pack 20261203T1230Z)
+# Noticeboard check 2026-12-07 (pack 20261207T1140Z)
 
-49 listings: 49 ok, 0 changed, 0 unreachable.
+49 listings: 44 ok, 0 changed, 5 unreachable.
+
+## Unreachable this week
+
+- peef-pbte
+- peef-outreach
+- peef-special-quota
+- peef-cmms
+- daad-masters
