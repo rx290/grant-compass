@@ -1,11 +1,11 @@
 {
  "format": "ENB1-manifest",
  "latest": {
-  "version": "20261214T1732Z",
-  "generated": "2026-12-14",
-  "file": "packs/noticeboard-20261214T1732Z.json",
-  "bytes": 81180,
-  "sha256": "85340d10d840ca832303a20296fea779e80eec309f9a6e8aa687749d18c3e745",
+  "version": "20261221T0901Z",
+  "generated": "2026-12-21",
+  "file": "packs/noticeboard-20261221T0901Z.json",
+  "bytes": 81225,
+  "sha256": "755bbc4d0c9a03113a8b42df2b5a64f10b6ccffbcf94496a36ee67b5fb77644b",
   "count": 49
  }
 }
